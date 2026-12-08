@@ -97,6 +97,28 @@ const cases = {
       "Artes e vídeos alinhados à identidade visual",
       "Nome profissional padronizado em todos os canais",
     ],
+    resultados: [
+      {
+        valor: "+101,3%",
+        rotulo: "Visualizações no Instagram",
+        detalhe: "4.064 views · 05/11–04/12/2026",
+      },
+      {
+        valor: "770",
+        rotulo: "Viewers no Instagram",
+        detalhe: "+75,4% no período",
+      },
+      {
+        valor: "734",
+        rotulo: "Visualizações no Google",
+        detalhe: "+7,4% · 263 interações",
+      },
+      {
+        valor: "5,0",
+        rotulo: "Avaliação no Google",
+        detalhe: "3 avaliações · termo mais buscado: “dentista piracicaba” (57 buscas)",
+      },
+    ],
   },
   "as-distribuidora": {
     name: "AS Distribuidora",
@@ -241,6 +263,38 @@ export default async function CasePage({ params }: PageProps) {
             </article>
           </div>
         </section>
+
+        {"resultados" in item ? (
+          <section className="px-6 py-16 md:py-24">
+            <div className="mx-auto max-w-7xl">
+              <p className="section-kicker">Resultados</p>
+              <h2 className="mt-5 text-3xl font-extrabold text-white md:text-4xl">
+                Os números do case
+              </h2>
+              <div className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+                {item.resultados.map((resultado) => (
+                  <article
+                    key={resultado.rotulo}
+                    className="rounded-2xl border border-white/10 bg-[#0B1638] p-7"
+                  >
+                    <p className="text-4xl font-extrabold">
+                      <span className="gradient-text">{resultado.valor}</span>
+                    </p>
+                    <p className="mt-3 font-bold text-white">
+                      {resultado.rotulo}
+                    </p>
+                    <p className="mt-1 text-sm leading-6 text-[#AAB7C4]">
+                      {resultado.detalhe}
+                    </p>
+                  </article>
+                ))}
+              </div>
+              <p className="mt-6 text-sm text-[#9AA8B6]">
+                Números autorizados pela cliente.
+              </p>
+            </div>
+          </section>
+        ) : null}
 
         <section className="px-6 py-16 md:py-24">
           <div className="mx-auto grid max-w-7xl gap-5 lg:grid-cols-[0.9fr_1.1fr]">

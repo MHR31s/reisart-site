@@ -18,6 +18,36 @@ const depoimentos = [
   },
 ];
 
+const caseAdilaine = {
+  nome: "Dra. Adilaine Guastalli",
+  contexto: "Odontologia · Piracicaba",
+  logo: "/case-adilaine.png",
+  texto:
+    "Organização do Instagram e do Google do consultório — com os números autorizados pela cliente.",
+  numeros: [
+    {
+      valor: "+101,3%",
+      rotulo: "Visualizações no Instagram",
+      detalhe: "4.064 views · 05/11–04/12/2026",
+    },
+    {
+      valor: "770",
+      rotulo: "Viewers no Instagram",
+      detalhe: "+75,4% no período",
+    },
+    {
+      valor: "734",
+      rotulo: "Visualizações no Google",
+      detalhe: "+7,4% · 263 interações",
+    },
+    {
+      valor: "5,0",
+      rotulo: "Avaliação no Google",
+      detalhe: "3 avaliações · “dentista piracicaba” (57 buscas)",
+    },
+  ],
+};
+
 export default function ProvaSocialResultados() {
   return (
     <section className="relative overflow-hidden bg-[#0B1638] px-6 py-20 md:py-28">
@@ -28,7 +58,7 @@ export default function ProvaSocialResultados() {
           <div className="max-w-3xl">
             <p className="section-kicker">Quem já passou por aqui</p>
             <h2 className="display mt-5 text-4xl text-white md:text-6xl">
-              Na palavra de{" "}
+              Resultado de{" "}
               <span className="gradient-text">quem contratou.</span>
             </h2>
           </div>
@@ -41,7 +71,7 @@ export default function ProvaSocialResultados() {
           </Link>
         </FadeIn>
 
-        <div className="-mx-6 mt-14 flex snap-x snap-mandatory items-stretch gap-4 overflow-x-auto px-6 pb-4 lg:mx-auto lg:grid lg:max-w-2xl lg:grid-cols-1 lg:gap-6 lg:overflow-visible lg:px-0 lg:pb-0">
+        <div className="-mx-6 mt-14 flex snap-x snap-mandatory items-stretch gap-4 overflow-x-auto px-6 pb-4 lg:mx-auto lg:grid lg:max-w-7xl lg:grid-cols-2 lg:gap-6 lg:overflow-visible lg:px-0 lg:pb-0">
           {depoimentos.map((depoimento, i) => (
             <FadeIn key={depoimento.nome} delay={i * 100} className="w-[84vw] max-w-sm shrink-0 snap-center lg:w-auto lg:max-w-none">
               <article className="no-surface flex h-full flex-col rounded-3xl border border-white/10 bg-white/[0.05] p-8 backdrop-blur">
@@ -93,6 +123,67 @@ export default function ProvaSocialResultados() {
               </article>
             </FadeIn>
           ))}
+
+          <FadeIn delay={100} className="w-[84vw] max-w-sm shrink-0 snap-center lg:w-auto lg:max-w-none">
+            <article className="no-surface flex h-full flex-col rounded-3xl border border-white/10 bg-white/[0.05] p-8 backdrop-blur">
+              <p className="text-xs font-extrabold uppercase tracking-[0.16em] text-[#8DB8FF]">
+                Case em destaque
+              </p>
+              <h3 className="mt-4 text-2xl font-extrabold text-white">
+                {caseAdilaine.nome}
+              </h3>
+              <p className="mt-1 text-sm text-[#9AA8B6]">
+                {caseAdilaine.contexto}
+              </p>
+              <p className="mt-5 text-base leading-8 text-[#E4ECF7]">
+                {caseAdilaine.texto}
+              </p>
+
+              <div className="mt-7 grid grid-cols-2 gap-4">
+                {caseAdilaine.numeros.map((numero) => (
+                  <div
+                    key={numero.rotulo}
+                    className="rounded-2xl border border-white/10 bg-[#05070D]/60 p-4"
+                  >
+                    <p className="text-3xl font-extrabold">
+                      <span className="gradient-text">{numero.valor}</span>
+                    </p>
+                    <p className="mt-2 text-xs font-bold leading-5 text-white">
+                      {numero.rotulo}
+                    </p>
+                    <p className="mt-1 text-xs leading-5 text-[#9AA8B6]">
+                      {numero.detalhe}
+                    </p>
+                  </div>
+                ))}
+              </div>
+
+              <div className="mt-8 flex items-center gap-4 border-t border-white/10 pt-6">
+                <span className="flex h-14 w-20 shrink-0 items-center justify-center rounded-xl bg-white px-2">
+                  <Image
+                    src={caseAdilaine.logo}
+                    alt=""
+                    width={72}
+                    height={40}
+                    style={{ width: "auto", height: "auto" }}
+                    loading="eager"
+                    className="max-h-9 max-w-full object-contain"
+                  />
+                </span>
+                <div>
+                  <Link
+                    href="/cases/adilaine-guastalli"
+                    className="font-bold text-[#8DB8FF] hover:text-white"
+                  >
+                    Ver o case →
+                  </Link>
+                  <p className="mt-0.5 text-sm text-[#9AA8B6]">
+                    Números autorizados pela cliente.
+                  </p>
+                </div>
+              </div>
+            </article>
+          </FadeIn>
         </div>
       </div>
     </section>

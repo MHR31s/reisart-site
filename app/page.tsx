@@ -144,6 +144,8 @@ export default function Home() {
 
         <LogoStrip />
 
+        <ProvaSocialResultados />
+
         <ProblemaSolucao />
 
         <ObjetivosServicos />
@@ -155,8 +157,6 @@ export default function Home() {
         <Metodo />
 
         <Planos />
-
-        <ProvaSocialResultados />
 
         <FAQ />
 

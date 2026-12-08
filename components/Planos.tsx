@@ -210,10 +210,10 @@ export default function Planos() {
                     </p>
 
                     <a
-                      href="#contato"
+                      href="/diagnostico"
                       onClick={() =>
                         trackLeadConversion({
-                          content_name: "solicitar_proposta",
+                          content_name: "solicitar_diagnostico",
                           plano: plano.slug,
                           source: "planos",
                         })
@@ -225,7 +225,7 @@ export default function Planos() {
                           : "bg-[#0B1638] text-white hover:bg-[#2144FF]",
                       ].join(" ")}
                     >
-                      Solicitar proposta
+                      Solicitar diagnóstico gratuito
                     </a>
                   </div>
                 </article>
@@ -242,7 +242,7 @@ export default function Planos() {
               sua empresa agora.
             </p>
             <a
-              href="#contato"
+              href="/diagnostico"
               onClick={() =>
                 trackLeadConversion({
                   content_name: "solicitar_diagnostico",

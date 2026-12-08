@@ -12,10 +12,22 @@ const n8nWebhookUrl =
   "https://energeticflea-n8n.cloudfy.live/webhook/reisart-lead-site";
 
 const checks = [
-  "Presença digital",
-  "Oferta e posicionamento",
-  "Canais de aquisição",
-  "Oportunidades de automação",
+  {
+    titulo: "Presença digital",
+    descricao: "Instagram, Google e site: o que está funcionando e o que está travando.",
+  },
+  {
+    titulo: "Oferta e posicionamento",
+    descricao: "Se está claro o que você vende e para quem.",
+  },
+  {
+    titulo: "Canais de aquisição",
+    descricao: "Por onde seus clientes podem chegar até você.",
+  },
+  {
+    titulo: "Oportunidades de automação",
+    descricao: "Onde a IA pode acelerar o seu atendimento.",
+  },
 ];
 
 const servicosInteresse = [
@@ -160,14 +172,27 @@ export default function Diagnostico() {
             empresa pode melhorar para gerar mais autoridade, contatos e vendas.
           </p>
 
-          <div className="mt-10 grid gap-4">
+          <p className="text-sm font-extrabold uppercase tracking-[0.16em] text-[#8DB8FF]">
+            O que o diagnóstico inclui
+          </p>
+
+          <div className="mt-5 grid gap-4">
             {checks.map((item) => (
-              <div key={item} className="flex items-center gap-3 text-[#DDE7F1]">
-                <CheckCircle2 size={20} className="text-[#3B82FF]" />
-                <span>{item}</span>
+              <div key={item.titulo} className="flex items-start gap-3 text-[#DDE7F1]">
+                <CheckCircle2 size={20} className="mt-1 shrink-0 text-[#3B82FF]" />
+                <p className="leading-7">
+                  <strong className="text-white">{item.titulo}:</strong>{" "}
+                  {item.descricao}
+                </p>
               </div>
             ))}
           </div>
+
+          <p className="mt-8 max-w-xl text-sm leading-7 text-[#9AA8B6]">
+            Depois do envio, o atendimento continua no WhatsApp, direto com o
+            fundador da Reisart — sem robô e sem fila de espera. Você recebe
+            a primeira leitura em até 1 dia útil.
+          </p>
         </div>
 
         <form

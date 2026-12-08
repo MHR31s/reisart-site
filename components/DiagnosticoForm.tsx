@@ -78,7 +78,7 @@ export default function DiagnosticoForm() {
       </h2>
       <p className="premium-copy mt-3 text-sm leading-7 text-[#AAB7C4]">
         Preencha os dados para iniciar a análise estratégica da sua presença
-        digital.
+        digital. Resposta em até 1 dia útil.
       </p>
 
       <div className="mt-8 grid gap-5 md:grid-cols-2">

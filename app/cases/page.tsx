@@ -51,7 +51,7 @@ const cases = [
     slug: "adilaine_guastalli",
     segment: "Odontologia",
     done:
-      "Organização do perfil no Google, do Instagram e das informações do consultório, com identidade visual consistente.",
+      "Organização do perfil no Google, do Instagram e das informações do consultório, com identidade visual consistente. Resultado: +101,3% em visualizações no Instagram (05/11–04/12/2026).",
     logo: "/case-adilaine.png",
     href: "/cases/adilaine-guastalli",
     claro: true,
