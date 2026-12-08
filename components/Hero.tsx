@@ -23,20 +23,20 @@ export default function Hero() {
   return (
     <section className="relative overflow-hidden bg-[#05070D]">
       <div className="absolute inset-0 premium-grid opacity-70" />
-      <div className="pointer-events-none absolute -left-40 top-10 h-[620px] w-[620px] rounded-full bg-[radial-gradient(circle,rgba(33,68,255,0.28)_0%,transparent_68%)] blur-3xl" />
-      <div className="pointer-events-none absolute -right-24 top-1/4 h-[560px] w-[560px] rounded-full bg-[radial-gradient(circle,rgba(59,130,255,0.22)_0%,transparent_70%)] blur-3xl" />
+      <div className="pointer-events-none absolute -left-40 top-10 h-[620px] w-[620px] rounded-full bg-[radial-gradient(circle,rgba(245,158,11,0.28)_0%,transparent_68%)] blur-3xl" />
+      <div className="pointer-events-none absolute -right-24 top-1/4 h-[560px] w-[560px] rounded-full bg-[radial-gradient(circle,rgba(251,146,60,0.22)_0%,transparent_70%)] blur-3xl" />
 
-      <div className="relative mx-auto grid min-h-[100svh] max-w-7xl items-center gap-6 px-6 pb-16 pt-32 lg:grid-cols-[1.08fr_0.92fr] lg:px-8 lg:pt-36">
+      <div className="relative mx-auto grid min-h-[100svh] max-w-7xl items-center gap-6 px-6 pb-16 pt-40 lg:grid-cols-[1.08fr_0.92fr] lg:px-8 lg:pt-44">
         {/* Texto */}
         <div>
-          <div className="inline-flex items-center gap-2.5 rounded-full border border-[#3B82FF]/35 bg-[#3B82FF]/10 px-4 py-2">
-            <span className="h-2 w-2 rounded-full bg-[#3B82FF] shadow-[0_0_12px_#3B82FF]" />
-            <span className="text-xs font-semibold tracking-[0.04em] text-[#A9C4FF] sm:text-sm">
+          <div className="inline-flex items-center gap-2.5 rounded-full border border-[#F59E0B]/35 bg-[#F59E0B]/10 px-4 py-2">
+            <span className="h-2 w-2 rounded-full bg-[#F59E0B] shadow-[0_0_12px_#F59E0B]" />
+            <span className="text-xs font-semibold tracking-[0.04em] text-[#FDE68A] sm:text-sm">
               Agência de marketing digital em Piracicaba/SP
             </span>
           </div>
 
-          <h1 className="display mt-7 text-[2.6rem] text-white sm:text-6xl lg:text-[4.4rem]">
+          <h1 className="display mt-7 text-[2.9rem] leading-[0.98] text-white sm:text-7xl lg:text-[5.3rem]">
             Marketing digital para empresas locais{" "}
             <span className="gradient-text">serem encontradas e escolhidas.</span>
           </h1>
@@ -74,7 +74,7 @@ export default function Hero() {
             {garantias.map(({ icon: Icon, texto }) => (
               <li key={texto} className="flex items-center gap-3">
                 <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg border border-white/12 bg-white/[0.05]">
-                  <Icon size={17} className="text-[#3B82FF]" />
+                  <Icon size={17} className="text-[#F59E0B]" />
                 </span>
                 <span className="leading-5">{texto}</span>
               </li>
@@ -85,7 +85,7 @@ export default function Hero() {
         {/* Visual */}
         <div className="relative mx-auto flex w-full max-w-[560px] items-end justify-center lg:min-h-[720px]">
           {/* brilho de fundo (sem molduras) */}
-          <div className="absolute bottom-6 left-1/2 h-[92%] w-[92%] -translate-x-1/2 rounded-full bg-[radial-gradient(circle_at_50%_40%,rgba(33,68,255,0.55)_0%,rgba(33,68,255,0.18)_45%,transparent_70%)]" />
+          <div className="absolute bottom-6 left-1/2 h-[92%] w-[92%] -translate-x-1/2 rounded-full bg-[radial-gradient(circle_at_50%_40%,rgba(245,158,11,0.55)_0%,rgba(245,158,11,0.18)_45%,transparent_70%)]" />
 
           <Image
             src="/maycon-hero.png"
@@ -98,8 +98,8 @@ export default function Hero() {
 
           {/* cards flutuantes (ilustrativos, sem números) */}
           <div className="glass float-slow absolute left-0 top-[14%] z-20 hidden sm:flex items-center gap-3 rounded-2xl px-4 py-3 shadow-2xl sm:-left-6">
-            <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-[#3B82FF]/25">
-              <Search size={18} className="text-[#9DBBFF]" />
+            <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-[#F59E0B]/25">
+              <Search size={18} className="text-[#FDE68A]" />
             </span>
             <div>
               <p className="text-sm font-bold text-white">Google Meu Negócio</p>
@@ -118,8 +118,8 @@ export default function Hero() {
           </div>
 
           <div className="glass float-slow absolute right-0 top-[6%] z-20 hidden sm:flex items-center gap-3 rounded-2xl px-4 py-3 shadow-2xl sm:-right-2">
-            <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-[#3B82FF]/25">
-              <TrendingUp size={18} className="text-[#9DBBFF]" />
+            <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-[#F59E0B]/25">
+              <TrendingUp size={18} className="text-[#FDE68A]" />
             </span>
             <div>
               <p className="text-sm font-bold text-white">Campanha no ar</p>

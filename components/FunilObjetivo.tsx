@@ -52,18 +52,18 @@ export default function FunilObjetivo() {
               <Link
                 key={objetivo.titulo}
                 href={objetivo.href}
-                className="group border border-white/10 bg-[#0B1638] p-7 transition duration-300 hover:-translate-y-1 hover:border-[#3B82FF]/50 hover:bg-[#121E2B]"
+                className="group border border-white/10 bg-[#171207] p-7 transition duration-300 hover:-translate-y-1 hover:border-[#F59E0B]/50 hover:bg-[#121E2B]"
               >
                 <div className="flex items-start justify-between gap-5">
-                  <div className="flex h-12 w-12 items-center justify-center border border-[#3B82FF]/25 bg-[#3B82FF]/10">
+                  <div className="flex h-12 w-12 items-center justify-center border border-[#F59E0B]/25 bg-[#F59E0B]/10">
                     <Icon
-                      className="text-[#3B82FF]"
+                      className="text-[#F59E0B]"
                       size={24}
                       strokeWidth={1.7}
                     />
                   </div>
                   <ArrowUpRight
-                    className="text-[#3B82FF] opacity-70 transition group-hover:opacity-100"
+                    className="text-[#F59E0B] opacity-70 transition group-hover:opacity-100"
                     size={22}
                   />
                 </div>
@@ -78,7 +78,7 @@ export default function FunilObjetivo() {
                       key={solucao}
                       className="flex items-center gap-3 text-base font-bold text-[#DDE7F1]"
                     >
-                      <Share2 size={16} className="text-[#3B82FF]" />
+                      <Share2 size={16} className="text-[#F59E0B]" />
                       {solucao}
                     </p>
                   ))}

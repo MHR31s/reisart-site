@@ -219,7 +219,7 @@ export default async function CasePage({ params }: PageProps) {
             <div
               className={[
                 "border border-white/10 p-10",
-                "claro" in item && item.claro ? "bg-white" : "bg-[#0B1638]",
+                "claro" in item && item.claro ? "bg-white" : "bg-[#171207]",
               ].join(" ")}
             >
               <Image
@@ -244,7 +244,7 @@ export default async function CasePage({ params }: PageProps) {
 
         <section className="bg-[#05070D] px-6 py-16 md:py-24">
           <div className="mx-auto grid max-w-7xl gap-5 lg:grid-cols-2">
-            <article className="rounded-2xl border border-white/10 bg-[#0B1638] p-7">
+            <article className="rounded-2xl border border-white/10 bg-[#171207] p-7">
               <h2 className="text-2xl font-extrabold text-white">
                 Desafio inicial
               </h2>
@@ -253,7 +253,7 @@ export default async function CasePage({ params }: PageProps) {
               </p>
             </article>
 
-            <article className="rounded-2xl border border-white/10 bg-[#0B1638] p-7">
+            <article className="rounded-2xl border border-white/10 bg-[#171207] p-7">
               <h2 className="text-2xl font-extrabold text-white">
                 Estratégia aplicada
               </h2>
@@ -275,7 +275,7 @@ export default async function CasePage({ params }: PageProps) {
                 {item.resultados.map((resultado) => (
                   <article
                     key={resultado.rotulo}
-                    className="rounded-2xl border border-white/10 bg-[#0B1638] p-7"
+                    className="rounded-2xl border border-white/10 bg-[#171207] p-7"
                   >
                     <p className="text-4xl font-extrabold">
                       <span className="gradient-text">{resultado.valor}</span>
@@ -298,7 +298,7 @@ export default async function CasePage({ params }: PageProps) {
 
         <section className="px-6 py-16 md:py-24">
           <div className="mx-auto grid max-w-7xl gap-5 lg:grid-cols-[0.9fr_1.1fr]">
-            <div className="rounded-2xl border border-white/10 bg-[#0B1638] p-7">
+            <div className="rounded-2xl border border-white/10 bg-[#171207] p-7">
               <h2 className="text-2xl font-extrabold text-white">
                 Entregas realizadas
               </h2>
@@ -314,7 +314,7 @@ export default async function CasePage({ params }: PageProps) {
               </div>
             </div>
 
-            <div className="rounded-2xl border border-[#3B82FF]/35 bg-[#0B1638] p-7">
+            <div className="rounded-2xl border border-[#F59E0B]/35 bg-[#171207] p-7">
               {"transformation" in item ? (
                 <>
                   <h2 className="text-2xl font-extrabold text-white">

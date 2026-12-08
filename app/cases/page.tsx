@@ -126,7 +126,7 @@ export default function CasesPage() {
             {cases.map((item) => (
               <article
                 key={item.name}
-                className="border border-white/10 bg-[#0B1638] p-7 transition duration-300 hover:border-[#3B82FF]/50 hover:bg-[#0B1638]"
+                className="border border-white/10 bg-[#171207] p-7 transition duration-300 hover:border-[#F59E0B]/50 hover:bg-[#171207]"
               >
                 <div
                   className={
@@ -143,7 +143,7 @@ export default function CasesPage() {
                     className="max-h-20 w-auto object-contain"
                   />
                 </div>
-                <p className="mt-7 text-xs font-bold uppercase tracking-[0.24em] text-[#3B82FF]">
+                <p className="mt-7 text-xs font-bold uppercase tracking-[0.24em] text-[#F59E0B]">
                   {item.segment}
                 </p>
                 <h2 className="mt-4 text-2xl font-extrabold text-white">
@@ -156,7 +156,7 @@ export default function CasesPage() {
                   href={item.href}
                   eventName="case_view"
                   eventParams={{ case_name: item.slug }}
-                  className="mt-8 inline-flex font-bold text-[#3B82FF] hover:text-white"
+                  className="mt-8 inline-flex font-bold text-[#F59E0B] hover:text-white"
                 >
                   Ver case
                 </TrackedLink>

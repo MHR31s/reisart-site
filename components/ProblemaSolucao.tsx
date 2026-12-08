@@ -47,7 +47,7 @@ export default function ProblemaSolucao() {
   return (
     <section className="relative overflow-hidden bg-[#05070D] px-6 py-20 md:py-28">
       <div className="premium-grid pointer-events-none absolute inset-0 opacity-40" />
-      <div className="pointer-events-none absolute -left-40 top-1/3 h-[480px] w-[480px] rounded-full bg-[radial-gradient(circle,rgba(33,68,255,0.22)_0%,transparent_70%)] blur-3xl" />
+      <div className="pointer-events-none absolute -left-40 top-1/3 h-[480px] w-[480px] rounded-full bg-[radial-gradient(circle,rgba(245,158,11,0.22)_0%,transparent_70%)] blur-3xl" />
 
       <div className="relative mx-auto max-w-7xl">
         <FadeIn className="max-w-4xl">
@@ -81,11 +81,11 @@ export default function ProblemaSolucao() {
         </div>
 
         <FadeIn delay={100}>
-          <div className="relative mt-20 overflow-hidden rounded-[2rem] border border-[#3B82FF]/30 bg-[linear-gradient(135deg,#0D1B45_0%,#0A1130_60%,#100A3A_100%)] p-8 md:p-12">
-            <div className="pointer-events-none absolute -right-24 -top-24 h-72 w-72 rounded-full bg-[radial-gradient(circle,rgba(59,130,255,0.35)_0%,transparent_70%)] blur-2xl" />
+          <div className="relative mt-20 overflow-hidden rounded-[2rem] border border-[#F59E0B]/30 bg-[linear-gradient(135deg,#1E1503_0%,#171207_60%,#241A05_100%)] p-8 md:p-12">
+            <div className="pointer-events-none absolute -right-24 -top-24 h-72 w-72 rounded-full bg-[radial-gradient(circle,rgba(251,146,60,0.35)_0%,transparent_70%)] blur-2xl" />
             <div className="relative grid gap-10 lg:grid-cols-[0.8fr_1.2fr] lg:items-center">
               <div>
-                <p className="text-xs font-bold uppercase tracking-[0.18em] text-[#7FB0FF]">
+                <p className="text-xs font-bold uppercase tracking-[0.18em] text-[#FCD34D]">
                   Como a Reisart resolve
                 </p>
                 <h3 className="display mt-4 text-3xl text-white md:text-4xl">
@@ -105,8 +105,8 @@ export default function ProblemaSolucao() {
                       key={item.titulo}
                       className="glass flex gap-4 rounded-2xl p-5"
                     >
-                      <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-[#3B82FF]/20">
-                        <Icon className="text-[#8DB8FF]" size={24} strokeWidth={1.8} />
+                      <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-[#F59E0B]/20">
+                        <Icon className="text-[#FCD34D]" size={24} strokeWidth={1.8} />
                       </span>
                       <div>
                         <h4 className="text-lg font-extrabold text-white">

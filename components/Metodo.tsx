@@ -46,7 +46,7 @@ export default function Metodo() {
       className="relative overflow-hidden bg-[#05070D] px-6 py-20 md:py-28"
     >
       <div className="premium-grid pointer-events-none absolute inset-0 opacity-30" />
-      <div className="pointer-events-none absolute left-1/2 top-0 h-[420px] w-[820px] -translate-x-1/2 rounded-full bg-[radial-gradient(ellipse,rgba(33,68,255,0.25)_0%,transparent_70%)] blur-3xl" />
+      <div className="pointer-events-none absolute left-1/2 top-0 h-[420px] w-[820px] -translate-x-1/2 rounded-full bg-[radial-gradient(ellipse,rgba(245,158,11,0.25)_0%,transparent_70%)] blur-3xl" />
 
       <div className="relative mx-auto max-w-7xl">
         <FadeIn className="mx-auto max-w-3xl text-center">
@@ -64,9 +64,9 @@ export default function Metodo() {
 
         <div className="relative mt-20">
           {/* linha horizontal (desktop) */}
-          <div className="absolute left-[10%] right-[10%] top-8 hidden h-px bg-[linear-gradient(90deg,transparent,#3B82FF_15%,#5B3DF5_85%,transparent)] shadow-[0_0_20px_rgba(59,130,255,0.8)] lg:block" />
+          <div className="absolute left-[10%] right-[10%] top-8 hidden h-px bg-[linear-gradient(90deg,transparent,#F59E0B_15%,#EA580C_85%,transparent)] shadow-[0_0_20px_rgba(251,146,60,0.8)] lg:block" />
           {/* linha vertical (mobile) */}
-          <div className="absolute bottom-6 left-8 top-6 w-px bg-[linear-gradient(180deg,#3B82FF,#5B3DF5)] shadow-[0_0_16px_rgba(59,130,255,0.7)] lg:hidden" />
+          <div className="absolute bottom-6 left-8 top-6 w-px bg-[linear-gradient(180deg,#F59E0B,#EA580C)] shadow-[0_0_16px_rgba(251,146,60,0.7)] lg:hidden" />
 
           <ol className="grid gap-10 lg:grid-cols-5 lg:gap-6">
             {etapas.map((etapa, i) => {
@@ -75,11 +75,11 @@ export default function Metodo() {
                 <li key={etapa.numero}>
                   <FadeIn delay={i * 110}>
                     <div className="flex gap-6 lg:flex-col lg:items-center lg:gap-0 lg:text-center">
-                      <span className="relative z-10 flex h-16 w-16 shrink-0 items-center justify-center rounded-full border border-[#3B82FF]/50 bg-[#0B1638] shadow-[0_0_30px_rgba(59,130,255,0.35)]">
-                        <Icon className="text-[#8DB8FF]" size={26} strokeWidth={1.7} />
+                      <span className="relative z-10 flex h-16 w-16 shrink-0 items-center justify-center rounded-full border border-[#F59E0B]/50 bg-[#171207] shadow-[0_0_30px_rgba(251,146,60,0.35)]">
+                        <Icon className="text-[#FCD34D]" size={26} strokeWidth={1.7} />
                       </span>
                       <div className="lg:mt-7">
-                        <span className="text-sm font-extrabold tracking-[0.3em] text-[#5B8CFF]">
+                        <span className="text-sm font-extrabold tracking-[0.3em] text-[#FBBF24]">
                           {etapa.numero}
                         </span>
                         <h3 className="mt-2 text-xl font-extrabold text-white">
