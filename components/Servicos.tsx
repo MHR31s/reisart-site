@@ -142,17 +142,17 @@ export default function Servicos() {
             return (
               <article
                 key={servico.titulo}
-                className="group flex min-h-[430px] flex-col border border-white/10 bg-[#171207] p-7 transition duration-300 hover:-translate-y-1 hover:border-[#F59E0B]/50 hover:bg-[#1E1709] hover:shadow-2xl hover:shadow-black/20 md:p-8"
+                className="group flex min-h-[430px] flex-col border border-white/10 bg-[#0B1638] p-7 transition duration-300 hover:-translate-y-1 hover:border-[#2144FF]/50 hover:bg-[#0B1638] hover:shadow-2xl hover:shadow-black/20 md:p-8"
               >
-                <div className="flex h-12 w-12 items-center justify-center rounded-xl border border-[#F59E0B]/25 bg-[#F59E0B]/10">
-                  <Icon className="text-[#F59E0B]" size={24} strokeWidth={1.7} />
+                <div className="flex h-12 w-12 items-center justify-center rounded-xl border border-[#2144FF]/25 bg-[#2144FF]/10">
+                  <Icon className="text-[#2144FF]" size={24} strokeWidth={1.7} />
                 </div>
 
-                <h3 className="mt-8 text-xl font-bold text-white">
+                <h3 className="mt-8 text-xl font-extrabold text-white">
                   {servico.titulo}
                 </h3>
 
-                <p className="mt-3 text-base font-extrabold leading-6 text-[#F59E0B]">
+                <p className="mt-3 text-base font-extrabold leading-6 text-[#2144FF]">
                   {servico.subtitulo}
                 </p>
 
@@ -167,7 +167,7 @@ export default function Servicos() {
                       className="flex gap-3 text-sm leading-6 text-[#DDE7F1]"
                     >
                       <CheckCircle2
-                        className="mt-0.5 shrink-0 text-[#F59E0B]"
+                        className="mt-0.5 shrink-0 text-[#2144FF]"
                         size={16}
                       />
                       <span>{beneficio}</span>
@@ -177,7 +177,7 @@ export default function Servicos() {
 
                 <Link
                   href={servico.href}
-                  className="mt-auto inline-flex rounded-lg border border-[#F59E0B]/45 px-4 py-3 text-center text-sm font-bold text-[#F59E0B] transition hover:border-[#B45309] hover:bg-[#B45309] hover:text-white"
+                  className="mt-auto inline-flex rounded-lg border border-[#2144FF]/45 px-4 py-3 text-center text-sm font-bold text-[#2144FF] transition hover:border-[#2144FF] hover:bg-[#2144FF] hover:text-white"
                 >
                   {servico.botao}
                 </Link>
@@ -185,9 +185,9 @@ export default function Servicos() {
             );
           })}
 
-          <article className="flex min-h-[280px] flex-col justify-between border border-[#F59E0B]/35 bg-[#171207] p-7 lg:col-span-3">
+          <article className="flex min-h-[280px] flex-col justify-between border border-[#2144FF]/35 bg-[#0B1638] p-7 lg:col-span-3">
             <div>
-              <Bot className="text-[#F59E0B]" size={28} strokeWidth={1.7} />
+              <Bot className="text-[#2144FF]" size={28} strokeWidth={1.7} />
               <h3 className="mt-8 text-2xl font-extrabold text-white md:text-3xl">
                 Não sabe qual serviço escolher?
               </h3>

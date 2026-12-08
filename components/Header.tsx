@@ -35,10 +35,10 @@ export default function Header() {
           : "bg-transparent",
       ].join(" ")}
     >
-      {/* Barra superior âmbar — recolhe ao rolar */}
+      {/* Barra superior azul — recolhe ao rolar */}
       <div
         className={[
-          "overflow-hidden bg-gradient-to-r from-[#F59E0B] via-[#FBBF24] to-[#F97316] text-[#231303] transition-all duration-300",
+          "overflow-hidden bg-gradient-to-r from-[#2144FF] via-[#3B82FF] to-[#2144FF] text-[#FFFFFF] transition-all duration-300",
           scrolled || menuOpen ? "max-h-0" : "max-h-10",
         ].join(" ")}
       >
@@ -100,7 +100,7 @@ export default function Header() {
           <a
             href="tel:+5519991392850"
             aria-label="Ligar para a Reisart"
-            className="flex h-11 w-11 items-center justify-center rounded-full border border-white/15 bg-white/[0.05] text-white hover:border-[#F59E0B] hover:bg-[#F59E0B]/20"
+            className="flex h-11 w-11 items-center justify-center rounded-full border border-white/15 bg-white/[0.05] text-white hover:border-[#2144FF] hover:bg-[#2144FF]/20"
           >
             <Phone size={18} />
           </a>
@@ -144,7 +144,7 @@ export default function Header() {
                 key={item.href}
                 href={item.href}
                 onClick={() => setMenuOpen(false)}
-                className="border-b border-white/[0.07] py-4 text-base font-semibold text-[#D3DEEA] hover:text-[#F59E0B]"
+                className="border-b border-white/[0.07] py-4 text-base font-semibold text-[#D3DEEA] hover:text-[#2144FF]"
               >
                 {item.label}
               </a>

@@ -40,9 +40,9 @@ export default function PorQueReisart() {
               const Icon = motivo.icon;
               return (
                 <FadeIn key={motivo.titulo} delay={i * 100}>
-                  <article className="group h-full bg-[#171207] p-7 transition-colors hover:bg-[#1E1709]">
-                    <div className="inline-flex h-11 w-11 items-center justify-center border border-[#F59E0B]/25 bg-[#F59E0B]/[0.08]">
-                      <Icon className="text-[#F59E0B]" size={22} />
+                  <article className="group h-full bg-[#0B1638] p-7 transition-colors hover:bg-[#0B1638]">
+                    <div className="inline-flex h-11 w-11 items-center justify-center border border-[#2144FF]/25 bg-[#2144FF]/[0.08]">
+                      <Icon className="text-[#2144FF]" size={22} />
                     </div>
                     <h3 className="mt-6 text-lg font-extrabold tracking-tight text-white">
                       {motivo.titulo}
