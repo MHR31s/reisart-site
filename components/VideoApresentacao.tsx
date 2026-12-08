@@ -2,6 +2,7 @@
 
 import { useRef } from "react";
 import FadeIn from "@/components/FadeIn";
+import BrowserFrame from "@/components/BrowserFrame";
 import { trackEvent } from "@/lib/gtag";
 
 const VIDEO_TITULO = "Reisart Marketing Digital — do invisível ao inevitável";
@@ -50,7 +51,7 @@ export default function VideoApresentacao() {
       id="apresentacao"
       className="relative overflow-hidden bg-[#05070D] px-6 py-20 md:py-28"
     >
-      <div className="pointer-events-none absolute left-1/2 top-1/2 h-[560px] w-[900px] -translate-x-1/2 -translate-y-1/2 rounded-full bg-[radial-gradient(circle,rgba(33,68,255,0.22)_0%,transparent_70%)] blur-3xl" />
+      <div className="pointer-events-none absolute left-1/2 top-1/2 h-[560px] w-[900px] -translate-x-1/2 -translate-y-1/2 rounded-full bg-[radial-gradient(circle,rgba(245,158,11,0.22)_0%,transparent_70%)] blur-3xl" />
 
       <div className="relative mx-auto max-w-6xl">
         <FadeIn className="mx-auto max-w-3xl text-center">
@@ -66,15 +67,19 @@ export default function VideoApresentacao() {
 
         <FadeIn delay={120} className="mt-12">
           {/* Celular: vídeo vertical */}
-          <Player
-            formato="9x16"
-            className="mx-auto block aspect-[9/16] w-full max-w-[380px] rounded-2xl border border-white/10 bg-black shadow-[0_20px_80px_rgba(33,68,255,0.35)] md:hidden"
-          />
+          <BrowserFrame className="mx-auto block w-full max-w-[380px] md:hidden">
+            <Player
+              formato="9x16"
+              className="block aspect-[9/16] w-full bg-black"
+            />
+          </BrowserFrame>
           {/* Tablet e desktop: vídeo horizontal */}
-          <Player
-            formato="16x9"
-            className="hidden aspect-video w-full rounded-2xl border border-white/10 bg-black shadow-[0_30px_120px_rgba(33,68,255,0.35)] md:block"
-          />
+          <BrowserFrame className="hidden md:block">
+            <Player
+              formato="16x9"
+              className="block aspect-video w-full bg-black"
+            />
+          </BrowserFrame>
         </FadeIn>
       </div>
     </section>

@@ -89,14 +89,14 @@ export default function Planos() {
   return (
     <section
       id="planos"
-      className="bg-[#F3F6FF] px-6 py-20 md:py-28"
+      className="bg-[#FAF5EC] px-6 py-20 md:py-28"
     >
       <div className="mx-auto max-w-7xl">
         <FadeIn className="mx-auto max-w-3xl text-center">
-          <p className="section-kicker justify-center text-[#2144FF]">
+          <p className="section-kicker justify-center text-[#B45309]">
             Planos Reisart
           </p>
-          <h2 className="display mt-5 text-4xl text-[#0B1638] md:text-6xl">
+          <h2 className="display mt-5 text-4xl text-[#171207] md:text-6xl">
             Escolha o nível de presença do{" "}
             <span className="gradient-text-light">momento da sua empresa.</span>
           </h2>
@@ -118,12 +118,12 @@ export default function Planos() {
                   className={[
                     "relative flex h-full flex-col rounded-3xl p-7 transition-all duration-300",
                     isRecomendado
-                      ? "bg-[linear-gradient(160deg,#2144FF_0%,#4B3DF0_100%)] text-white shadow-[0_30px_70px_rgba(33,68,255,0.4)] lg:-translate-y-4 lg:pb-11 lg:pt-10"
-                      : "border border-[#DCE3F5] bg-white text-[#0B1638] shadow-[0_10px_30px_rgba(33,68,255,0.06)] hover:-translate-y-1 hover:shadow-[0_20px_50px_rgba(33,68,255,0.14)]",
+                      ? "bg-[linear-gradient(160deg,#FBBF24_0%,#F97316_100%)] text-[#231303] shadow-[0_30px_70px_rgba(245,158,11,0.45)] lg:-translate-y-4 lg:pb-11 lg:pt-10"
+                      : "border border-[#EADFC9] bg-white text-[#171207] shadow-[0_10px_30px_rgba(245,158,11,0.06)] hover:-translate-y-1 hover:shadow-[0_20px_50px_rgba(245,158,11,0.14)]",
                   ].join(" ")}
                 >
                   {isRecomendado && (
-                    <span className="absolute -top-3 left-1/2 -translate-x-1/2 whitespace-nowrap rounded-full bg-white px-4 py-1.5 text-[11px] font-extrabold uppercase tracking-[0.16em] text-[#2144FF] shadow-lg">
+                    <span className="absolute -top-3 left-1/2 -translate-x-1/2 whitespace-nowrap rounded-full bg-white px-4 py-1.5 text-[11px] font-extrabold uppercase tracking-[0.16em] text-[#B45309] shadow-lg">
                       Mais escolhido
                     </span>
                   )}
@@ -132,17 +132,17 @@ export default function Planos() {
                     <span
                       className={[
                         "flex h-12 w-12 items-center justify-center rounded-2xl",
-                        isRecomendado ? "bg-white/20" : "bg-[#EAF0FF]",
+                        isRecomendado ? "bg-[#231303]/10" : "bg-[#FEF3C7]",
                       ].join(" ")}
                     >
                       <Icon
-                        className={isRecomendado ? "text-white" : "text-[#2144FF]"}
+                        className={isRecomendado ? "text-[#231303]" : "text-[#B45309]"}
                         size={22}
                         strokeWidth={1.8}
                       />
                     </span>
                     {!isRecomendado && (
-                      <span className="rounded-full bg-[#EAF0FF] px-3 py-1 text-[10px] font-extrabold uppercase tracking-[0.12em] text-[#2144FF]">
+                      <span className="rounded-full bg-[#FEF3C7] px-3 py-1 text-[10px] font-extrabold uppercase tracking-[0.12em] text-[#B45309]">
                         {plano.destaque}
                       </span>
                     )}
@@ -153,7 +153,7 @@ export default function Planos() {
                   <p
                     className={[
                       "mt-3 text-sm font-bold leading-6",
-                      isRecomendado ? "text-[#DCE6FF]" : "text-[#2144FF]",
+                      isRecomendado ? "text-[#5B3A08]" : "text-[#B45309]",
                     ].join(" ")}
                   >
                     {plano.subtitulo}
@@ -162,7 +162,7 @@ export default function Planos() {
                   <p
                     className={[
                       "mt-4 text-sm leading-7",
-                      isRecomendado ? "text-[#E6ECFF]" : "text-[#4A5878]",
+                      isRecomendado ? "text-[#4A2F05]" : "text-[#4A5878]",
                     ].join(" ")}
                   >
                     {plano.objetivo}
@@ -171,7 +171,7 @@ export default function Planos() {
                   <ul
                     className={[
                       "mt-6 space-y-3 border-t pt-6",
-                      isRecomendado ? "border-white/25" : "border-[#E3E9F7]",
+                      isRecomendado ? "border-[#231303]/15" : "border-[#E3E9F7]",
                     ].join(" ")}
                   >
                     {plano.topicos.map((topico) => (
@@ -179,13 +179,13 @@ export default function Planos() {
                         key={topico}
                         className={[
                           "flex gap-3 text-sm leading-6",
-                          isRecomendado ? "text-white" : "text-[#2A3960]",
+                          isRecomendado ? "text-[#231303]" : "text-[#2A3960]",
                         ].join(" ")}
                       >
                         <CheckCircle2
                           className={[
                             "mt-0.5 shrink-0",
-                            isRecomendado ? "text-white" : "text-[#2144FF]",
+                            isRecomendado ? "text-[#231303]" : "text-[#B45309]",
                           ].join(" ")}
                           size={16}
                         />
@@ -198,11 +198,11 @@ export default function Planos() {
                     <p
                       className={[
                         "text-xs leading-6",
-                        isRecomendado ? "text-[#DCE6FF]" : "text-[#6B7A99]",
+                        isRecomendado ? "text-[#5B3A08]" : "text-[#6B7A99]",
                       ].join(" ")}
                     >
                       <strong
-                        className={isRecomendado ? "text-white" : "text-[#2A3960]"}
+                        className={isRecomendado ? "text-[#231303]" : "text-[#2A3960]"}
                       >
                         Ideal para:
                       </strong>{" "}
@@ -221,8 +221,8 @@ export default function Planos() {
                       className={[
                         "mt-5 inline-flex w-full items-center justify-center rounded-xl px-4 py-3.5 text-sm font-extrabold transition",
                         isRecomendado
-                          ? "bg-white text-[#2144FF] hover:shadow-[0_10px_28px_rgba(0,0,0,0.25)]"
-                          : "bg-[#0B1638] text-white hover:bg-[#2144FF]",
+                          ? "bg-[#231303] text-white hover:shadow-[0_10px_28px_rgba(0,0,0,0.35)]"
+                          : "bg-[#171207] text-white hover:bg-[#B45309]",
                       ].join(" ")}
                     >
                       Solicitar diagnóstico gratuito
@@ -235,9 +235,9 @@ export default function Planos() {
         </div>
 
         <FadeIn>
-          <div className="mx-auto mt-16 flex max-w-4xl flex-col items-center justify-between gap-5 rounded-3xl border border-[#DCE3F5] bg-white p-7 text-center shadow-[0_10px_30px_rgba(33,68,255,0.06)] md:flex-row md:text-left">
+          <div className="mx-auto mt-16 flex max-w-4xl flex-col items-center justify-between gap-5 rounded-3xl border border-[#EADFC9] bg-white p-7 text-center shadow-[0_10px_30px_rgba(245,158,11,0.06)] md:flex-row md:text-left">
             <p className="max-w-xl text-base leading-7 text-[#3B4A6B]">
-              <strong className="text-[#0B1638]">Não sabe qual plano escolher?</strong>{" "}
+              <strong className="text-[#171207]">Não sabe qual plano escolher?</strong>{" "}
               O diagnóstico define prioridade, canais e ritmo de execução para a
               sua empresa agora.
             </p>

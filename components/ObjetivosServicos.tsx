@@ -139,11 +139,11 @@ export default function ObjetivosServicos() {
   const atual = objetivos.find((o) => o.id === ativo) ?? objetivos[0];
 
   return (
-    <section id="servicos" className="bg-[#F3F6FF] px-6 py-20 md:py-28">
+    <section id="servicos" className="bg-[#FAF5EC] px-6 py-20 md:py-28">
       <div className="mx-auto max-w-7xl">
         <FadeIn className="mx-auto max-w-3xl text-center">
-          <p className="section-kicker justify-center text-[#2144FF]">Serviços</p>
-          <h2 className="display mt-5 text-4xl text-[#0B1638] md:text-6xl">
+          <p className="section-kicker justify-center text-[#B45309]">Serviços</p>
+          <h2 className="display mt-5 text-4xl text-[#171207] md:text-6xl">
             O que sua empresa precisa <span className="gradient-text-light">hoje?</span>
           </h2>
           <p className="mt-6 text-lg leading-8 text-[#4A5878]">
@@ -172,8 +172,8 @@ export default function ObjetivosServicos() {
                   onClick={() => setAtivo(obj.id)}
                   className={`inline-flex items-center gap-2 rounded-full border px-5 py-3 text-sm font-bold transition ${
                     selecionado
-                      ? "border-transparent bg-[linear-gradient(135deg,#2144FF,#5B3DF5)] text-white shadow-[0_10px_28px_rgba(33,68,255,0.35)]"
-                      : "border-[#CBD5EE] bg-white text-[#2A3960] hover:border-[#2144FF] hover:text-[#2144FF]"
+                      ? "border-transparent bg-[linear-gradient(135deg,#FBBF24,#F97316)] text-[#231303] shadow-[0_10px_28px_rgba(245,158,11,0.4)]"
+                      : "border-[#CBD5EE] bg-white text-[#2A3960] hover:border-[#B45309] hover:text-[#B45309]"
                   }`}
                 >
                   <Icon size={17} />
@@ -188,11 +188,11 @@ export default function ObjetivosServicos() {
           role="tabpanel"
           id={`painel-${atual.id}`}
           aria-labelledby={`tab-${atual.id}`}
-          className="mt-12 grid gap-8 overflow-hidden rounded-[2rem] bg-[#0B1638] p-6 shadow-[0_30px_80px_rgba(11,22,56,0.25)] md:p-10 lg:grid-cols-[0.8fr_1.2fr] lg:gap-12"
+          className="mt-12 grid gap-8 overflow-hidden rounded-[2rem] bg-[#171207] p-6 shadow-[0_30px_80px_rgba(11,22,56,0.25)] md:p-10 lg:grid-cols-[0.8fr_1.2fr] lg:gap-12"
         >
           <div className="flex flex-col justify-between gap-8">
             <div>
-              <p className="text-xs font-bold uppercase tracking-[0.18em] text-[#7FB0FF]">
+              <p className="text-xs font-bold uppercase tracking-[0.18em] text-[#FCD34D]">
                 {atual.rotulo}
               </p>
               <h3 className="display mt-4 text-3xl text-white md:text-4xl">
@@ -215,10 +215,10 @@ export default function ObjetivosServicos() {
                 <li key={servico.nome}>
                   <Link
                     href={servico.href}
-                    className="group glass flex items-center gap-5 rounded-2xl p-5 transition hover:-translate-y-0.5 hover:border-[#3B82FF]/60 hover:bg-white/10 md:p-6"
+                    className="group glass flex items-center gap-5 rounded-2xl p-5 transition hover:-translate-y-0.5 hover:border-[#F59E0B]/60 hover:bg-white/10 md:p-6"
                   >
-                    <span className="flex h-14 w-14 shrink-0 items-center justify-center rounded-xl bg-[#3B82FF]/20">
-                      <Icon className="text-[#8DB8FF]" size={26} strokeWidth={1.8} />
+                    <span className="flex h-14 w-14 shrink-0 items-center justify-center rounded-xl bg-[#F59E0B]/20">
+                      <Icon className="text-[#FCD34D]" size={26} strokeWidth={1.8} />
                     </span>
                     <div className="flex-1">
                       <h4 className="text-lg font-extrabold text-white">
@@ -230,7 +230,7 @@ export default function ObjetivosServicos() {
                     </div>
                     <ArrowUpRight
                       size={22}
-                      className="shrink-0 text-[#8DB8FF] transition group-hover:-translate-y-0.5 group-hover:translate-x-0.5"
+                      className="shrink-0 text-[#FCD34D] transition group-hover:-translate-y-0.5 group-hover:translate-x-0.5"
                     />
                   </Link>
                 </li>

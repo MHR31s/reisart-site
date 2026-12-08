@@ -117,7 +117,7 @@ export default function ServicosPage() {
             {services.map((service) => (
               <article
                 key={service.title}
-                className="border border-white/10 bg-[#0B1638] p-7 transition duration-300 hover:border-[#3B82FF]/50 hover:bg-[#0B1638]"
+                className="border border-white/10 bg-[#171207] p-7 transition duration-300 hover:border-[#F59E0B]/50 hover:bg-[#171207]"
               >
                 <h2 className="text-2xl font-extrabold text-white">
                   {service.title}
@@ -127,7 +127,7 @@ export default function ServicosPage() {
                 </p>
                 <Link
                   href={service.href}
-                  className="mt-8 inline-flex font-bold text-[#3B82FF] hover:text-white"
+                  className="mt-8 inline-flex font-bold text-[#F59E0B] hover:text-white"
                 >
                   Saiba Mais
                 </Link>

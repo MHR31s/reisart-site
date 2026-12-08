@@ -172,14 +172,14 @@ export default function Diagnostico() {
             empresa pode melhorar para gerar mais autoridade, contatos e vendas.
           </p>
 
-          <p className="text-sm font-extrabold uppercase tracking-[0.16em] text-[#8DB8FF]">
+          <p className="text-sm font-extrabold uppercase tracking-[0.16em] text-[#FCD34D]">
             O que o diagnóstico inclui
           </p>
 
           <div className="mt-5 grid gap-4">
             {checks.map((item) => (
               <div key={item.titulo} className="flex items-start gap-3 text-[#DDE7F1]">
-                <CheckCircle2 size={20} className="mt-1 shrink-0 text-[#3B82FF]" />
+                <CheckCircle2 size={20} className="mt-1 shrink-0 text-[#F59E0B]" />
                 <p className="leading-7">
                   <strong className="text-white">{item.titulo}:</strong>{" "}
                   {item.descricao}
@@ -197,7 +197,7 @@ export default function Diagnostico() {
 
         <form
           onSubmit={handleSubmit}
-          className="grid min-w-0 gap-5 rounded-2xl border border-white/10 bg-[#0B1638] p-6 shadow-2xl shadow-black/30 md:grid-cols-2 md:p-8"
+          className="grid min-w-0 gap-5 rounded-2xl border border-white/10 bg-[#171207] p-6 shadow-2xl shadow-black/30 md:grid-cols-2 md:p-8"
         >
           <input
             name="nome"
@@ -266,8 +266,8 @@ export default function Diagnostico() {
             <p
               className={`md:col-span-2 border px-4 py-3 text-sm leading-6 ${
                 feedback.type === "success"
-                  ? "border-[#3B82FF]/40 bg-[#3B82FF]/10 text-[#DDE7F1]"
-                  : "border-[#3B82FF]/45 bg-[#3B82FF]/10 text-[#3B82FF]"
+                  ? "border-[#F59E0B]/40 bg-[#F59E0B]/10 text-[#DDE7F1]"
+                  : "border-[#DC2626]/50 bg-[#DC2626]/10 text-[#FCA5A5]"
               }`}
               role="status"
               aria-live="polite"

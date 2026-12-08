@@ -3,7 +3,7 @@
 import { useEffect, useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
-import { ArrowUpRight, MessageCircle, Menu, Phone, X } from "lucide-react";
+import { ArrowUpRight, MapPin, MessageCircle, Menu, Phone, X } from "lucide-react";
 import TrackedLink from "@/components/TrackedLink";
 
 const navItems = [
@@ -35,6 +35,30 @@ export default function Header() {
           : "bg-transparent",
       ].join(" ")}
     >
+      {/* Barra superior âmbar — recolhe ao rolar */}
+      <div
+        className={[
+          "overflow-hidden bg-gradient-to-r from-[#F59E0B] via-[#FBBF24] to-[#F97316] text-[#231303] transition-all duration-300",
+          scrolled || menuOpen ? "max-h-0" : "max-h-10",
+        ].join(" ")}
+      >
+        <div className="mx-auto flex h-9 max-w-7xl items-center justify-center gap-4 px-6 text-xs font-bold sm:justify-between lg:px-8">
+          <p className="hidden items-center gap-2 sm:flex">
+            <MapPin size={13} />
+            Agência de marketing digital em Piracicaba/SP
+          </p>
+          <TrackedLink
+            href="/diagnostico"
+            eventName="diagnostico_click"
+            eventParams={{ source: "topbar" }}
+            className="inline-flex items-center gap-1.5 hover:underline"
+          >
+            Solicitar diagnóstico gratuito
+            <ArrowUpRight size={13} />
+          </TrackedLink>
+        </div>
+      </div>
+
       <div
         className={[
           "mx-auto flex max-w-7xl items-center justify-between gap-6 px-6 transition-all duration-300 lg:px-8",
@@ -60,15 +84,14 @@ export default function Header() {
           </div>
         </Link>
 
-        <nav className="hidden items-center gap-8 lg:flex">
+        <nav className="hidden items-center gap-1 rounded-full border border-white/10 bg-white/[0.04] p-1.5 lg:flex">
           {navItems.map((item) => (
             <a
               key={item.href}
               href={item.href}
-              className="group relative text-sm font-semibold text-[#D3DEEA] hover:text-white"
+              className="rounded-full px-4 py-2 text-sm font-semibold text-[#D3DEEA] transition hover:bg-white/10 hover:text-white"
             >
               {item.label}
-              <span className="absolute -bottom-1.5 left-0 h-0.5 w-0 rounded-full bg-[#3B82FF] transition-all duration-300 group-hover:w-full" />
             </a>
           ))}
         </nav>
@@ -77,7 +100,7 @@ export default function Header() {
           <a
             href="tel:+5519991392850"
             aria-label="Ligar para a Reisart"
-            className="flex h-11 w-11 items-center justify-center rounded-full border border-white/15 bg-white/[0.05] text-white hover:border-[#3B82FF] hover:bg-[#3B82FF]/20"
+            className="flex h-11 w-11 items-center justify-center rounded-full border border-white/15 bg-white/[0.05] text-white hover:border-[#F59E0B] hover:bg-[#F59E0B]/20"
           >
             <Phone size={18} />
           </a>
@@ -121,7 +144,7 @@ export default function Header() {
                 key={item.href}
                 href={item.href}
                 onClick={() => setMenuOpen(false)}
-                className="border-b border-white/[0.07] py-4 text-base font-semibold text-[#D3DEEA] hover:text-[#3B82FF]"
+                className="border-b border-white/[0.07] py-4 text-base font-semibold text-[#D3DEEA] hover:text-[#F59E0B]"
               >
                 {item.label}
               </a>
