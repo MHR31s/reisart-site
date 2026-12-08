@@ -51,7 +51,7 @@ export default function VideoApresentacao() {
       id="apresentacao"
       className="relative overflow-hidden bg-[#05070D] px-6 py-20 md:py-28"
     >
-      <div className="pointer-events-none absolute left-1/2 top-1/2 h-[560px] w-[900px] -translate-x-1/2 -translate-y-1/2 rounded-full bg-[radial-gradient(circle,rgba(245,158,11,0.22)_0%,transparent_70%)] blur-3xl" />
+      <div className="pointer-events-none absolute left-1/2 top-1/2 h-[560px] w-[900px] -translate-x-1/2 -translate-y-1/2 rounded-full bg-[radial-gradient(circle,rgba(33,68,255,0.22)_0%,transparent_70%)] blur-3xl" />
 
       <div className="relative mx-auto max-w-6xl">
         <FadeIn className="mx-auto max-w-3xl text-center">

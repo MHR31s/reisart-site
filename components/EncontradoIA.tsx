@@ -33,9 +33,9 @@ const pilares = [
 
 export default function EncontradoIA() {
   return (
-    <section className="relative overflow-hidden bg-[#0A0805] px-6 py-20 md:py-28">
+    <section className="relative overflow-hidden bg-[#05070D] px-6 py-20 md:py-28">
       <div className="pointer-events-none absolute -right-40 top-10 h-[520px] w-[520px] rounded-full bg-[radial-gradient(circle,rgba(234,88,12,0.32)_0%,transparent_70%)] blur-3xl" />
-      <div className="pointer-events-none absolute -left-40 bottom-0 h-[420px] w-[420px] rounded-full bg-[radial-gradient(circle,rgba(245,158,11,0.28)_0%,transparent_70%)] blur-3xl" />
+      <div className="pointer-events-none absolute -left-40 bottom-0 h-[420px] w-[420px] rounded-full bg-[radial-gradient(circle,rgba(33,68,255,0.28)_0%,transparent_70%)] blur-3xl" />
 
       <div className="relative mx-auto grid max-w-7xl grid-cols-1 gap-14 lg:grid-cols-2 lg:items-center">
         <FadeIn className="min-w-0">
@@ -55,8 +55,8 @@ export default function EncontradoIA() {
               const Icon = pilar.icon;
               return (
                 <li key={pilar.titulo} className="flex gap-4">
-                  <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-[#F59E0B]/15 ring-1 ring-[#F59E0B]/30">
-                    <Icon className="text-[#FCD34D]" size={22} strokeWidth={1.8} />
+                  <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-[#2144FF]/15 ring-1 ring-[#2144FF]/30">
+                    <Icon className="text-[#93C5FD]" size={22} strokeWidth={1.8} />
                   </span>
                   <div>
                     <h3 className="text-base font-extrabold text-white">
@@ -84,8 +84,8 @@ export default function EncontradoIA() {
         <FadeIn delay={120} className="min-w-0">
           <div className="relative mx-auto w-full max-w-xl">
             <div className="float-slow glass rounded-3xl p-5 shadow-[0_30px_80px_rgba(0,0,0,0.45)] md:p-7">
-              <div className="flex items-center gap-3 rounded-full bg-white px-5 py-3 text-[#171207] shadow-lg">
-                <Search size={18} className="shrink-0 text-[#B45309]" />
+              <div className="flex items-center gap-3 rounded-full bg-white px-5 py-3 text-[#0B1638] shadow-lg">
+                <Search size={18} className="shrink-0 text-[#2144FF]" />
                 <span className="min-w-0 truncate text-sm font-semibold md:text-base">
                   melhor empresa de serviço perto de mim
                 </span>
@@ -103,12 +103,12 @@ export default function EncontradoIA() {
                 </span>
               </div>
 
-              <div className="mt-5 rounded-2xl bg-white p-5 text-[#171207]">
+              <div className="mt-5 rounded-2xl bg-white p-5 text-[#0B1638]">
                 <p className="text-[0.7rem] font-bold uppercase tracking-[0.14em] text-[#6B7A99]">
                   Sua empresa, do jeito certo
                 </p>
                 <p className="mt-2 text-lg font-extrabold">Nome da sua empresa</p>
-                <div className="mt-1 flex items-center gap-1 text-[#F5B301]">
+                <div className="mt-1 flex items-center gap-1 text-[#3B82FF]">
                   {[0, 1, 2, 3, 4].map((n) => (
                     <Star key={n} size={15} fill="currentColor" />
                   ))}
@@ -123,7 +123,7 @@ export default function EncontradoIA() {
               </div>
 
               <div className="mt-4 flex items-start gap-3 rounded-2xl border border-white/15 bg-white/5 p-4">
-                <Sparkles size={18} className="mt-0.5 shrink-0 text-[#FCD34D]" />
+                <Sparkles size={18} className="mt-0.5 shrink-0 text-[#93C5FD]" />
                 <p className="text-sm leading-6 text-[#C7D2DE]">
                   Quando sua presença é clara, fica mais fácil para o Google e
                   para as IAs entenderem e recomendarem sua empresa.

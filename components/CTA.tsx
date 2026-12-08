@@ -16,7 +16,7 @@ export default function CTA() {
       className="relative py-32 px-6 overflow-hidden"
     >
       {/* Glow */}
-      <div className="absolute inset-0 bg-gradient-to-br from-amber-500/10 via-transparent to-orange-600/10" />
+      <div className="absolute inset-0 bg-gradient-to-br from-[#2144FF]/10 via-transparent to-[#2144FF]/10" />
 
       <div className="relative max-w-5xl mx-auto">
 
@@ -32,11 +32,11 @@ export default function CTA() {
             text-center
           "
         >
-          <span className="text-amber-400 uppercase tracking-[0.3em] text-sm font-semibold">
+          <span className="text-[#3B82FF] uppercase tracking-[0.3em] text-sm font-semibold">
             Diagnóstico Estratégico
           </span>
 
-          <h2 className="mt-6 text-4xl md:text-6xl font-bold text-white leading-tight">
+          <h2 className="mt-6 text-4xl md:text-6xl font-extrabold text-white leading-tight">
             Sua empresa está preparada para crescer?
           </h2>
 
@@ -64,7 +64,7 @@ export default function CTA() {
               >
                 <CheckCircle2
                   size={18}
-                  className="text-amber-400"
+                  className="text-[#3B82FF]"
                 />
 
                 <span className="text-slate-200">
@@ -100,8 +100,8 @@ export default function CTA() {
               py-5
               rounded-2xl
               bg-gradient-to-r
-              from-amber-500
-              to-orange-600
+              from-[#2144FF]
+              to-[#2144FF]
               text-white
               font-semibold
               text-lg
@@ -109,7 +109,7 @@ export default function CTA() {
               transition-all
               duration-300
               shadow-lg
-              shadow-amber-500/20
+              shadow-[#2144FF]/20
             "
           >
             Começar Diagnóstico

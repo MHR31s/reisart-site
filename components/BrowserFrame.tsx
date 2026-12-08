@@ -16,7 +16,7 @@ export default function BrowserFrame({
 }) {
   return (
     <div
-      className={`browser-frame overflow-hidden rounded-2xl border border-white/10 bg-[#171207] ${className}`}
+      className={`browser-frame overflow-hidden rounded-2xl border border-white/10 bg-[#0B1638] ${className}`}
     >
       <div className="browser-frame-bar" aria-hidden="true">
         <span className="browser-frame-dot bg-[#FF5F57]" />

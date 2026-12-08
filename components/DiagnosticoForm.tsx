@@ -71,7 +71,7 @@ export default function DiagnosticoForm() {
   return (
     <form
       onSubmit={handleSubmit}
-      className="rounded-2xl border border-[#F59E0B]/35 bg-[#171207] p-6 md:p-8"
+      className="rounded-2xl border border-[#2144FF]/35 bg-[#0B1638] p-6 md:p-8"
     >
       <h2 className="text-2xl font-extrabold text-white">
         Solicitar Diagnóstico
@@ -90,7 +90,7 @@ export default function DiagnosticoForm() {
               name={field.name}
               type={field.type}
               placeholder={field.placeholder}
-              className="border border-white/10 bg-[#05070D] px-4 py-3 text-white outline-none transition placeholder:text-[#647386] focus:border-[#F59E0B]"
+              className="border border-white/10 bg-[#05070D] px-4 py-3 text-white outline-none transition placeholder:text-[#647386] focus:border-[#2144FF]"
             />
           </label>
         ))}
@@ -101,7 +101,7 @@ export default function DiagnosticoForm() {
         <select
           required
           name="objetivo"
-          className="border border-white/10 bg-[#05070D] px-4 py-3 text-white outline-none transition focus:border-[#F59E0B]"
+          className="border border-white/10 bg-[#05070D] px-4 py-3 text-white outline-none transition focus:border-[#2144FF]"
         >
           <option value="">Selecione uma opção</option>
           <option value="aparecer_mais">Quero aparecer mais</option>

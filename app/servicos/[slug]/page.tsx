@@ -321,7 +321,7 @@ export default async function ServicePage({ params }: PageProps) {
 
         <section className="bg-[#05070D] px-6 py-16 md:py-24">
           <div className="mx-auto grid max-w-7xl gap-5 lg:grid-cols-2">
-            <article className="border border-white/10 bg-[#171207] p-7">
+            <article className="border border-white/10 bg-[#0B1638] p-7">
               <p className="section-kicker">Problema do cliente</p>
               <h2 className="mt-4 text-2xl font-extrabold text-white md:text-3xl">
                 O que normalmente trava o resultado
@@ -331,7 +331,7 @@ export default async function ServicePage({ params }: PageProps) {
               </p>
             </article>
 
-            <article className="border border-white/10 bg-[#171207] p-7">
+            <article className="border border-white/10 bg-[#0B1638] p-7">
               <p className="section-kicker">Como a Reisart resolve</p>
               <h2 className="mt-4 text-2xl font-extrabold text-white md:text-3xl">
                 Estratégia antes da execução
@@ -354,7 +354,7 @@ export default async function ServicePage({ params }: PageProps) {
                 {service.benefits.map((benefit) => (
                   <div
                     key={benefit}
-                    className="border border-white/10 bg-[#171207] p-5 text-[#DDE7F1]"
+                    className="border border-white/10 bg-[#0B1638] p-5 text-[#DDE7F1]"
                   >
                     {benefit}
                   </div>
@@ -362,7 +362,7 @@ export default async function ServicePage({ params }: PageProps) {
               </div>
             </div>
 
-            <aside className="border border-[#F59E0B]/35 bg-[#171207] p-7">
+            <aside className="border border-[#2144FF]/35 bg-[#0B1638] p-7">
               <h2 className="text-2xl font-extrabold text-white">
                 Para quem é indicado
               </h2>

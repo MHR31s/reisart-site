@@ -44,8 +44,8 @@ export default function FAQ() {
     <section id="faq" className="bg-white px-6 py-20 md:py-28">
       <div className="mx-auto grid max-w-7xl gap-12 lg:grid-cols-[0.8fr_1.2fr] lg:gap-20">
         <div className="lg:sticky lg:top-32 lg:self-start">
-          <p className="section-kicker text-[#B45309]">FAQ</p>
-          <h2 className="display mt-5 text-4xl text-[#171207] md:text-5xl">
+          <p className="section-kicker text-[#2144FF]">FAQ</p>
+          <h2 className="display mt-5 text-4xl text-[#0B1638] md:text-5xl">
             Perguntas <span className="gradient-text-light">frequentes</span>
           </h2>
           <p className="mt-6 max-w-sm text-base leading-7 text-[#4A5878]">
@@ -59,13 +59,13 @@ export default function FAQ() {
             <details
               key={faq.pergunta}
               open={i === 0}
-              className="group rounded-2xl border border-[#EADFC9] bg-[#FFFDF8] px-6 py-5 transition open:border-[#B45309]/40 open:bg-white open:shadow-[0_16px_40px_rgba(245,158,11,0.1)]"
+              className="group rounded-2xl border border-[#CBD5EE] bg-[#FFFFFF] px-6 py-5 transition open:border-[#2144FF]/40 open:bg-white open:shadow-[0_16px_40px_rgba(33,68,255,0.1)]"
             >
-              <summary className="flex cursor-pointer list-none items-center justify-between gap-6 text-left text-lg font-extrabold text-[#171207]">
+              <summary className="flex cursor-pointer list-none items-center justify-between gap-6 text-left text-lg font-extrabold text-[#0B1638]">
                 <span>{faq.pergunta}</span>
                 <span
                   aria-hidden="true"
-                  className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-[#FEF3C7] text-xl leading-none text-[#B45309] transition-transform group-open:rotate-45"
+                  className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-[#DBEAFE] text-xl leading-none text-[#2144FF] transition-transform group-open:rotate-45"
                 >
                   +
                 </span>

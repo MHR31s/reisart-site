@@ -12,7 +12,7 @@ export default function Stats() {
 
         {stats.map((item) => (
           <div key={item.titulo}>
-            <h2 className="text-5xl font-bold text-amber-400">
+            <h2 className="text-5xl font-extrabold text-[#3B82FF]">
               {item.numero}
             </h2>
 

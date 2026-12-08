@@ -17,9 +17,9 @@ export default function AboutMaycon() {
       <div className="mx-auto grid max-w-7xl gap-14 lg:grid-cols-[0.85fr_1.15fr] lg:items-center lg:gap-20">
         <FadeIn className="relative order-2 lg:order-1">
           <div className="relative mx-auto max-w-md">
-            <div className="absolute inset-x-0 bottom-0 top-10 bg-[radial-gradient(ellipse_at_50%_55%,rgba(245,158,11,0.28)_0%,transparent_68%)]" />
+            <div className="absolute inset-x-0 bottom-0 top-10 bg-[radial-gradient(ellipse_at_50%_55%,rgba(33,68,255,0.28)_0%,transparent_68%)]" />
             <BrowserFrame className="relative z-10">
-              <div className="bg-[radial-gradient(ellipse_at_50%_45%,rgba(245,158,11,0.16)_0%,transparent_70%)] px-6 pt-8">
+              <div className="bg-[radial-gradient(ellipse_at_50%_45%,rgba(33,68,255,0.16)_0%,transparent_70%)] px-6 pt-8">
                 <Image
                   src="/maycon-about.png"
                   alt="Maycon Reis, fundador da Reisart"
@@ -30,7 +30,7 @@ export default function AboutMaycon() {
               </div>
             </BrowserFrame>
             <div className="relative z-20 mt-4 text-center">
-              <p className="text-sm font-extrabold text-[#171207]">Maycon Reis</p>
+              <p className="text-sm font-extrabold text-[#0B1638]">Maycon Reis</p>
               <p className="text-xs font-semibold text-[#4A5878]">
                 Fundador · Reisart
               </p>
@@ -39,11 +39,11 @@ export default function AboutMaycon() {
         </FadeIn>
 
         <FadeIn className="order-1 lg:order-2" delay={100}>
-          <p className="section-kicker text-[#B45309]">
+          <p className="section-kicker text-[#2144FF]">
             Quem está por trás da Reisart
           </p>
 
-          <h2 className="display mt-5 text-4xl text-[#171207] md:text-6xl">
+          <h2 className="display mt-5 text-4xl text-[#0B1638] md:text-6xl">
             Estratégia antes de execução.{" "}
             <span className="gradient-text-light">Sempre.</span>
           </h2>
@@ -64,7 +64,7 @@ export default function AboutMaycon() {
             </p>
             <p>
               Porque marketing sem direção gera movimento.{" "}
-              <strong className="font-extrabold text-[#171207]">
+              <strong className="font-extrabold text-[#0B1638]">
                 Estratégia gera crescimento.
               </strong>
             </p>
@@ -74,9 +74,9 @@ export default function AboutMaycon() {
             {pontos.map((ponto) => (
               <li
                 key={ponto}
-                className="flex items-center gap-2 text-sm font-bold text-[#B45309]"
+                className="flex items-center gap-2 text-sm font-bold text-[#2144FF]"
               >
-                <span className="h-1.5 w-1.5 rounded-full bg-[#B45309]" />
+                <span className="h-1.5 w-1.5 rounded-full bg-[#2144FF]" />
                 {ponto}
               </li>
             ))}
@@ -96,7 +96,7 @@ export default function AboutMaycon() {
             </TrackedLink>
             <Link
               href="/cases"
-              className="inline-flex items-center gap-2 text-sm font-bold text-[#B45309] hover:underline"
+              className="inline-flex items-center gap-2 text-sm font-bold text-[#2144FF] hover:underline"
             >
               Ver trabalhos realizados
               <ArrowRight size={16} />

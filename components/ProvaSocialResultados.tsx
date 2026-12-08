@@ -51,8 +51,8 @@ const caseAdilaine = {
 
 export default function ProvaSocialResultados() {
   return (
-    <section className="relative overflow-hidden bg-[#171207] px-6 py-20 md:py-28">
-      <div className="pointer-events-none absolute -right-40 -top-20 h-[520px] w-[520px] rounded-full bg-[radial-gradient(circle,rgba(251,146,60,0.25)_0%,transparent_70%)] blur-3xl" />
+    <section id="resultados" className="relative overflow-hidden bg-[#0B1638] px-6 py-20 md:py-28">
+      <div className="pointer-events-none absolute -right-40 -top-20 h-[520px] w-[520px] rounded-full bg-[radial-gradient(circle,rgba(59,130,255,0.25)_0%,transparent_70%)] blur-3xl" />
 
       <div className="relative mx-auto max-w-7xl">
         <FadeIn className="flex flex-col justify-between gap-6 md:flex-row md:items-end">
@@ -65,7 +65,7 @@ export default function ProvaSocialResultados() {
           </div>
           <Link
             href="/cases"
-            className="inline-flex shrink-0 items-center gap-2 text-sm font-bold text-[#FCD34D] hover:text-white"
+            className="inline-flex shrink-0 items-center gap-2 text-sm font-bold text-[#93C5FD] hover:text-white"
           >
             Ver todos os cases
             <ArrowRight size={16} />
@@ -76,7 +76,7 @@ export default function ProvaSocialResultados() {
           {depoimentos.map((depoimento, i) => (
             <FadeIn key={depoimento.nome} delay={i * 100} className="w-[84vw] max-w-sm shrink-0 snap-center lg:w-auto lg:max-w-none">
               <article className="no-surface flex h-full flex-col rounded-3xl border border-white/10 bg-white/[0.05] p-8 backdrop-blur">
-                <Quote className="text-[#F59E0B]" size={34} strokeWidth={1.5} />
+                <Quote className="text-[#2144FF]" size={34} strokeWidth={1.5} />
                 <p className="mt-5 flex-1 text-base leading-8 text-[#E4ECF7]">
                   {depoimento.texto}
                   {"link" in depoimento && depoimento.link ? (
@@ -86,7 +86,7 @@ export default function ProvaSocialResultados() {
                         href={depoimento.link.href}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="font-bold text-[#FCD34D] hover:text-white"
+                        className="font-bold text-[#93C5FD] hover:text-white"
                       >
                         {depoimento.link.rotulo} →
                       </a>
@@ -127,7 +127,7 @@ export default function ProvaSocialResultados() {
 
           <FadeIn delay={100} className="w-[84vw] max-w-sm shrink-0 snap-center lg:w-auto lg:max-w-none">
             <article className="no-surface flex h-full flex-col rounded-3xl border border-white/10 bg-white/[0.05] p-8 backdrop-blur">
-              <p className="text-xs font-extrabold uppercase tracking-[0.16em] text-[#FCD34D]">
+              <p className="text-xs font-extrabold uppercase tracking-[0.16em] text-[#93C5FD]">
                 Case em destaque
               </p>
               <h3 className="mt-4 text-2xl font-extrabold text-white">
@@ -176,7 +176,7 @@ export default function ProvaSocialResultados() {
                 <div>
                   <Link
                     href="/cases/adilaine-guastalli"
-                    className="font-bold text-[#FCD34D] hover:text-white"
+                    className="font-bold text-[#93C5FD] hover:text-white"
                   >
                     Ver o case →
                   </Link>

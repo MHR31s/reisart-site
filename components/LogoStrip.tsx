@@ -20,10 +20,10 @@ function Fila({ ocultar = false }: { ocultar?: boolean }) {
         <li
           key={marca.name}
           className={[
-            "flex h-24 w-52 items-center justify-center rounded-2xl border px-6 shadow-[0_6px_20px_rgba(245,158,11,0.06)]",
+            "flex h-24 w-52 items-center justify-center rounded-2xl border px-6 shadow-[0_6px_20px_rgba(33,68,255,0.06)]",
             "escuro" in marca && marca.escuro
-              ? "border-[#171207] bg-[#171207]"
-              : "border-[#EADFC9] bg-white",
+              ? "border-[#0B1638] bg-[#0B1638]"
+              : "border-[#CBD5EE] bg-white",
           ].join(" ")}
         >
           <Image
@@ -42,7 +42,7 @@ function Fila({ ocultar = false }: { ocultar?: boolean }) {
 
 export default function LogoStrip() {
   return (
-    <section className="bg-[#FAF5EC] px-6 py-16 md:py-20">
+    <section className="bg-[#FFFFFF] px-6 py-16 md:py-20">
       <div className="mx-auto max-w-7xl">
         <FadeIn>
           <p className="text-center text-sm font-bold uppercase tracking-[0.16em] text-[#4A5878]">
