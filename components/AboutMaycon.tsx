@@ -40,7 +40,7 @@ export default function AboutMaycon() {
 
         <FadeIn className="order-1 lg:order-2" delay={100}>
           <p className="section-kicker text-[#2144FF]">
-            Quem está por trás da Reisart
+            /// 05 · Quem está por trás da Reisart
           </p>
 
           <h2 className="display mt-5 text-4xl text-[#0B1638] md:text-6xl">

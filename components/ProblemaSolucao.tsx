@@ -1,3 +1,5 @@
+"use client";
+
 import Link from "next/link";
 import { ArrowRight, BadgeCheck, BrainCircuit, MessageCircleMore } from "lucide-react";
 import FadeIn from "@/components/FadeIn";
@@ -43,6 +45,55 @@ const solucoes = [
   },
 ];
 
+/**
+ * Problemas que o visitante reconhece (modelo Mestre + chips da página
+ * do curso): clicar num chip preenche o formulário de diagnóstico
+ * (serviço de interesse + maior desafio) e rola até ele.
+ */
+const problemas = [
+  {
+    rotulo: "Quero aparecer no Google e no Maps",
+    servico: "Google Meu Negócio",
+    desafio: "Quero aparecer no Google e no Maps em Piracicaba",
+  },
+  {
+    rotulo: "Quero mais pedidos no WhatsApp",
+    servico: "Tráfego Pago",
+    desafio: "Quero mais pedidos no WhatsApp",
+  },
+  {
+    rotulo: "Meu site não traz ligações",
+    servico: "Criação de Sites",
+    desafio: "Meu site não traz ligações",
+  },
+  {
+    rotulo: "Quero aparecer no ChatGPT",
+    servico: "Diagnóstico Estratégico",
+    desafio: "Quero aparecer no ChatGPT quando perguntam por empresas em Piracicaba",
+  },
+  {
+    rotulo: "Quero profissionalizar minha empresa",
+    servico: "Criação de Sites",
+    desafio: "Quero profissionalizar minha empresa",
+  },
+  {
+    rotulo: "Quero automatizar meu atendimento",
+    servico: "Automações e Inteligência Artificial",
+    desafio: "Quero automatizar meu atendimento",
+  },
+];
+
+function escolherProblema(problema: (typeof problemas)[number]) {
+  window.dispatchEvent(
+    new CustomEvent("reisart:diagnostico", {
+      detail: { servico: problema.servico, desafio: problema.desafio },
+    }),
+  );
+  document
+    .getElementById("contato")
+    ?.scrollIntoView({ behavior: "smooth", block: "start" });
+}
+
 export default function ProblemaSolucao() {
   return (
     <section className="relative overflow-hidden bg-[#05070D] px-6 py-20 md:py-28">
@@ -51,7 +102,7 @@ export default function ProblemaSolucao() {
 
       <div className="relative mx-auto max-w-7xl">
         <FadeIn className="max-w-4xl">
-          <p className="section-kicker">O problema</p>
+          <p className="section-kicker">/// 01 · O problema</p>
           <h2 className="display mt-5 text-4xl text-white md:text-6xl">
             Sua empresa pode estar{" "}
             <span className="gradient-text">perdendo vendas</span> sem perceber.
@@ -60,6 +111,29 @@ export default function ProblemaSolucao() {
             Antes de chamar no WhatsApp, o cliente passa por três decisões. Se
             sua empresa falha em uma, a venda vai para o concorrente.
           </p>
+        </FadeIn>
+
+        <FadeIn delay={80}>
+          <div className="mt-14">
+            <p className="text-base font-extrabold text-white md:text-lg">
+              Que tipo de ajuda sua empresa precisa?
+            </p>
+            <p className="mt-2 text-sm leading-6 text-[#9AA8B6]">
+              Toque no seu problema — ele já vai preenchido para o diagnóstico.
+            </p>
+            <div className="mt-6 flex flex-wrap gap-3">
+              {problemas.map((problema) => (
+                <button
+                  key={problema.rotulo}
+                  type="button"
+                  onClick={() => escolherProblema(problema)}
+                  className="rounded-full border border-[#2144FF]/40 bg-[#2144FF]/10 px-5 py-3 text-sm font-bold text-[#DDE7F1] transition hover:-translate-y-0.5 hover:border-[#3B82FF] hover:bg-[#2144FF]/25 hover:text-white hover:shadow-[0_0_24px_rgba(59,130,255,0.35)]"
+                >
+                  {problema.rotulo}
+                </button>
+              ))}
+            </div>
+          </div>
         </FadeIn>
 
         <div className="mt-16 grid gap-10 md:grid-cols-3 md:gap-8">

@@ -1,6 +1,6 @@
 "use client";
 
-import { ChangeEvent, FormEvent, useState } from "react";
+import { ChangeEvent, FormEvent, useEffect, useState } from "react";
 import { ArrowUpRight, CheckCircle2, Loader2 } from "lucide-react";
 import {
   trackContactConversion,
@@ -62,10 +62,28 @@ const formatPhone = (value: string) => {
 export default function Diagnostico() {
   const [telefone, setTelefone] = useState("");
   const [isSubmitting, setIsSubmitting] = useState(false);
+  const [servicoInteresse, setServicoInteresse] = useState("");
+  const [desafio, setDesafio] = useState("");
   const [feedback, setFeedback] = useState<{
     type: "success" | "error";
     message: string;
   } | null>(null);
+
+  // Preenchimento vindo dos chips de problema da home ("Que tipo de ajuda
+  // sua empresa precisa?"): preenche serviço de interesse + maior desafio.
+  useEffect(() => {
+    const onProblema = (event: Event) => {
+      const detail = (event as CustomEvent<{
+        servico?: string;
+        desafio?: string;
+      }>).detail;
+      if (detail?.servico) setServicoInteresse(detail.servico);
+      if (detail?.desafio) setDesafio(detail.desafio);
+    };
+    window.addEventListener("reisart:diagnostico", onProblema);
+    return () =>
+      window.removeEventListener("reisart:diagnostico", onProblema);
+  }, []);
 
   const handlePhoneChange = (event: ChangeEvent<HTMLInputElement>) => {
     setTelefone(formatPhone(event.target.value));
@@ -141,6 +159,8 @@ export default function Diagnostico() {
       });
       form.reset();
       setTelefone("");
+      setServicoInteresse("");
+      setDesafio("");
     } catch (error) {
       console.error("Erro ao enviar lead para o webhook do n8n:", error);
       setFeedback({
@@ -162,7 +182,7 @@ export default function Diagnostico() {
     <section id="contato" className="bg-[#05070D] px-6 py-20 md:py-28">
       <div className="mx-auto grid max-w-7xl grid-cols-1 gap-12 lg:grid-cols-[0.9fr_1.1fr] lg:items-start">
         <div>
-          <p className="section-kicker">Diagnóstico estratégico</p>
+          <p className="section-kicker">/// 09 · Diagnóstico estratégico</p>
           <h2 className="mt-5 text-3xl font-extrabold leading-tight text-white md:text-5xl">
             Descubra o que está travando seu crescimento digital.
           </h2>
@@ -241,7 +261,8 @@ export default function Diagnostico() {
           <select
             name="servicoInteresse"
             required
-            defaultValue=""
+            value={servicoInteresse}
+            onChange={(event) => setServicoInteresse(event.target.value)}
             className="premium-input md:col-span-2"
           >
             <option value="" disabled>
@@ -259,6 +280,8 @@ export default function Diagnostico() {
             placeholder="Principal Desafio"
             rows={5}
             required
+            value={desafio}
+            onChange={(event) => setDesafio(event.target.value)}
             className="premium-input md:col-span-2"
           />
 

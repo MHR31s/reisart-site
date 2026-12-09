@@ -94,7 +94,7 @@ export default function Planos() {
       <div className="mx-auto max-w-7xl">
         <FadeIn className="mx-auto max-w-3xl text-center">
           <p className="section-kicker justify-center text-[#2144FF]">
-            Planos Reisart
+            /// 07 · Planos Reisart
           </p>
           <h2 className="display mt-5 text-4xl text-[#0B1638] md:text-6xl">
             Escolha o nível de presença do{" "}

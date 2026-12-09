@@ -20,6 +20,11 @@ const faqs = [
       "Sim. Redes sociais ativas ajudam a construir confiança antes do contato. Não se trata apenas de postar, mas de sustentar autoridade e percepção de valor.",
   },
   {
+    pergunta: "Vocês me ajudam a aparecer no ChatGPT?",
+    resposta:
+      "Sim — e sem promessas falsas: ninguém controla as respostas das IAs. O nosso trabalho é deixar sua empresa fácil de encontrar e de citar: Google Meu Negócio otimizado, site claro e bem estruturado e conteúdo e reputação consistentes.",
+  },
+  {
     pergunta: "Vocês atendem qualquer segmento?",
     resposta:
       "A Reisart atende diferentes segmentos locais, mas a recomendação depende do diagnóstico. O objetivo é entender se existe encaixe entre demanda, oferta e estratégia.",
@@ -44,7 +49,7 @@ export default function FAQ() {
     <section id="faq" className="bg-white px-6 py-20 md:py-28">
       <div className="mx-auto grid max-w-7xl gap-12 lg:grid-cols-[0.8fr_1.2fr] lg:gap-20">
         <div className="lg:sticky lg:top-32 lg:self-start">
-          <p className="section-kicker text-[#2144FF]">FAQ</p>
+          <p className="section-kicker text-[#2144FF]">/// 08 · Dúvidas frequentes</p>
           <h2 className="display mt-5 text-4xl text-[#0B1638] md:text-5xl">
             Perguntas <span className="gradient-text-light">frequentes</span>
           </h2>

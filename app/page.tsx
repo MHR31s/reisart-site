@@ -3,18 +3,19 @@ import Header from "@/components/Header";
 import Hero from "@/components/Hero";
 import AboutMaycon from "@/components/AboutMaycon";
 import Ticker from "@/components/Ticker";
-import VideoApresentacao from "@/components/VideoApresentacao";
 import LogoStrip from "@/components/LogoStrip";
 import ProblemaSolucao from "@/components/ProblemaSolucao";
 import ObjetivosServicos from "@/components/ObjetivosServicos";
 import EncontradoIA from "@/components/EncontradoIA";
 import Planos from "@/components/Planos";
 import ProvaSocialResultados from "@/components/ProvaSocialResultados";
+import FaixaNumeros from "@/components/FaixaNumeros";
 import Metodo from "@/components/Metodo";
 import FAQ, { faqJsonLd } from "@/components/FAQ";
 import Diagnostico from "@/components/Diagnostico";
 import Footer from "@/components/Footer";
 import WhatsAppButton from "@/components/WhatsAppButton";
+import BarraContato from "@/components/BarraContato";
 
 const businessJsonLd = {
   "@context": "https://schema.org",
@@ -140,19 +141,19 @@ export default function Home() {
 
         <Ticker />
 
-        <VideoApresentacao />
-
-        <LogoStrip />
+        <ProblemaSolucao />
 
         <ProvaSocialResultados />
 
-        <ProblemaSolucao />
+        <LogoStrip />
 
         <ObjetivosServicos />
 
         <EncontradoIA />
 
         <AboutMaycon />
+
+        <FaixaNumeros />
 
         <Metodo />
 
@@ -166,6 +167,11 @@ export default function Home() {
       <Footer />
 
       <WhatsAppButton />
+
+      <BarraContato />
+
+      {/* Espaço para a barra de contato fixa no mobile não cobrir o rodapé */}
+      <div aria-hidden="true" className="h-16 bg-[#05070D] md:hidden" />
     </>
   );
 }

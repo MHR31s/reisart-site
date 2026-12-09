@@ -50,7 +50,7 @@ export default function Metodo() {
 
       <div className="relative mx-auto max-w-7xl">
         <FadeIn className="mx-auto max-w-3xl text-center">
-          <p className="section-kicker justify-center">Método MH360°</p>
+          <p className="section-kicker justify-center">/// 06 · Método MH360°</p>
           <h2 className="display mt-5 text-4xl text-white md:text-6xl">
             Marketing com visão completa do{" "}
             <span className="gradient-text">negócio.</span>

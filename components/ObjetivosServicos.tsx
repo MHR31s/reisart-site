@@ -142,7 +142,7 @@ export default function ObjetivosServicos() {
     <section id="servicos" className="bg-[#FFFFFF] px-6 py-20 md:py-28">
       <div className="mx-auto max-w-7xl">
         <FadeIn className="mx-auto max-w-3xl text-center">
-          <p className="section-kicker justify-center text-[#2144FF]">Serviços</p>
+          <p className="section-kicker justify-center text-[#2144FF]">/// 03 · Serviços</p>
           <h2 className="display mt-5 text-4xl text-[#0B1638] md:text-6xl">
             O que sua empresa precisa <span className="gradient-text-light">hoje?</span>
           </h2>
