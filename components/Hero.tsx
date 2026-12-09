@@ -1,14 +1,19 @@
+"use client";
+
+import { useRef } from "react";
 import Image from "next/image";
 import {
   ArrowUpRight,
   MapPin,
   MessageCircle,
-  Search,
   ShieldCheck,
   TrendingUp,
   UserRound,
 } from "lucide-react";
 import TrackedLink from "@/components/TrackedLink";
+import BrowserFrame from "@/components/BrowserFrame";
+import HeroForm from "@/components/HeroForm";
+import { trackEvent } from "@/lib/gtag";
 
 const whatsappLink =
   "https://wa.me/5519991392850?text=Ol%C3%A1,%20quero%20solicitar%20um%20diagn%C3%B3stico%20estrat%C3%A9gico%20para%20minha%20empresa.";
@@ -19,6 +24,40 @@ const garantias = [
   { icon: MapPin, texto: "Agência de Piracicaba/SP" },
 ];
 
+const VIDEO_TITULO = "Reisart Marketing Digital — do invisível ao inevitável";
+
+function Player() {
+  const jaTocou = useRef(false);
+
+  return (
+    <video
+      className="block aspect-video w-full bg-black"
+      controls
+      playsInline
+      preload="none"
+      poster="/video/reisart-apresentacao-16x9.jpg"
+      aria-label={VIDEO_TITULO}
+      onPlay={() => {
+        if (jaTocou.current) return;
+        jaTocou.current = true;
+        trackEvent("video_play", { video_title: VIDEO_TITULO, formato: "16x9" });
+      }}
+      onEnded={() =>
+        trackEvent("video_complete", { video_title: VIDEO_TITULO, formato: "16x9" })
+      }
+    >
+      <source src="/video/reisart-apresentacao-16x9.mp4" type="video/mp4" />
+      <track
+        src="/video/reisart-apresentacao.pt-BR.vtt"
+        kind="captions"
+        srcLang="pt-BR"
+        label="Português"
+      />
+      Seu navegador não suporta vídeo.
+    </video>
+  );
+}
+
 export default function Hero() {
   return (
     <section className="relative overflow-hidden bg-[#05070D]">
@@ -26,9 +65,9 @@ export default function Hero() {
       <div className="pointer-events-none absolute -left-40 top-10 h-[620px] w-[620px] rounded-full bg-[radial-gradient(circle,rgba(33,68,255,0.28)_0%,transparent_68%)] blur-3xl" />
       <div className="pointer-events-none absolute -right-24 top-1/4 h-[560px] w-[560px] rounded-full bg-[radial-gradient(circle,rgba(59,130,255,0.22)_0%,transparent_70%)] blur-3xl" />
 
-      <div className="relative mx-auto grid min-h-[100svh] max-w-7xl items-center gap-6 px-6 pb-16 pt-40 lg:grid-cols-[1.08fr_0.92fr] lg:px-8 lg:pt-44">
-        {/* Texto */}
-        <div>
+      <div className="relative mx-auto grid max-w-7xl gap-10 px-6 pb-16 pt-36 sm:pt-40 lg:grid-cols-12 lg:gap-8 lg:px-8 lg:pb-20 lg:pt-44">
+        {/* Coluna esquerda — uma só ideia + CTAs */}
+        <div className="lg:col-span-5 lg:pt-4">
           <div className="inline-flex items-center gap-2.5 rounded-full border border-[#2144FF]/35 bg-[#2144FF]/10 px-4 py-2">
             <span className="h-2 w-2 rounded-full bg-[#2144FF] shadow-[0_0_12px_#2144FF]" />
             <span className="text-xs font-semibold tracking-[0.04em] text-[#BFDBFE] sm:text-sm">
@@ -36,7 +75,7 @@ export default function Hero() {
             </span>
           </div>
 
-          <h1 className="display mt-7 text-[2.9rem] leading-[0.98] text-white sm:text-7xl lg:text-[5.3rem]">
+          <h1 className="display mt-7 text-[2.9rem] leading-[0.98] text-white sm:text-7xl lg:text-[4.6rem]">
             Marketing digital para empresas locais{" "}
             <span className="gradient-text">serem encontradas e escolhidas.</span>
           </h1>
@@ -82,48 +121,70 @@ export default function Hero() {
           </ul>
         </div>
 
-        {/* Visual */}
-        <div className="relative mx-auto flex w-full max-w-[560px] items-end justify-center lg:min-h-[720px]">
-          {/* brilho de fundo (sem molduras) */}
-          <div className="absolute bottom-6 left-1/2 h-[92%] w-[92%] -translate-x-1/2 rounded-full bg-[radial-gradient(circle_at_50%_40%,rgba(33,68,255,0.55)_0%,rgba(33,68,255,0.18)_45%,transparent_70%)]" />
+        {/* Coluna central — logo oficial + vídeo em moldura de navegador */}
+        <div className="relative lg:col-span-4">
+          <div className="pointer-events-none absolute left-1/2 top-0 h-64 w-64 -translate-x-1/2 rounded-full bg-[radial-gradient(circle,rgba(59,130,255,0.35)_0%,transparent_70%)] blur-3xl" />
+          <div className="relative flex flex-col items-center">
+            <Image
+              src="/logo.png"
+              alt="Reisart Marketing Digital"
+              width={575}
+              height={434}
+              priority
+              className="h-auto w-56 object-contain drop-shadow-[0_0_28px_rgba(59,130,255,0.45)] sm:w-64"
+            />
 
-          <Image
-            src="/maycon-hero.png"
-            alt="Maycon Reis, fundador da Reisart Marketing Digital"
-            width={1000}
-            height={1400}
-            priority
-            className="relative z-10 h-auto max-h-[520px] w-auto object-contain [mask-image:linear-gradient(to_bottom,#000_80%,transparent_100%)] [-webkit-mask-image:linear-gradient(to_bottom,#000_80%,transparent_100%)] lg:max-h-[680px]"
-          />
-
-          {/* cards flutuantes (ilustrativos, sem números) */}
-          <div className="glass float-slow absolute left-0 top-[14%] z-20 hidden sm:flex items-center gap-3 rounded-2xl px-4 py-3 shadow-2xl sm:-left-6">
-            <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-[#2144FF]/25">
-              <Search size={18} className="text-[#BFDBFE]" />
-            </span>
-            <div>
-              <p className="text-sm font-bold text-white">Google Meu Negócio</p>
-              <p className="text-xs text-[#A9BBD0]">Perfil otimizado</p>
+            <div className="relative mt-8 w-full">
+              <BrowserFrame className="w-full" url="reisartmkd.com.br">
+                <Player />
+              </BrowserFrame>
+              <div className="glass float-slow absolute -right-2 -top-5 z-20 hidden items-center gap-3 rounded-2xl px-4 py-3 shadow-2xl sm:flex">
+                <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-[#25D366]/25">
+                  <MessageCircle size={18} className="text-[#5CE38B]" />
+                </span>
+                <div>
+                  <p className="text-sm font-bold text-white">Nova conversa</p>
+                  <p className="text-xs text-[#A9BBD0]">chegando no WhatsApp</p>
+                </div>
+              </div>
             </div>
-          </div>
 
-          <div className="glass float-slower absolute right-0 top-[40%] z-20 hidden sm:flex items-center gap-3 rounded-2xl px-4 py-3 shadow-2xl sm:-right-4">
-            <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-[#25D366]/25">
-              <MessageCircle size={18} className="text-[#5CE38B]" />
-            </span>
-            <div>
-              <p className="text-sm font-bold text-white">Nova conversa</p>
-              <p className="text-xs text-[#A9BBD0]">chegando no WhatsApp</p>
+            <p className="mt-6 max-w-md text-center text-sm leading-6 text-[#9AA8B6]">
+              <strong className="font-extrabold text-white">
+                Do invisível ao inevitável.
+              </strong>{" "}
+              Em 21 segundos, o que a gente faz pelo seu negócio: estratégia,
+              performance e crescimento.
+            </p>
+          </div>
+        </div>
+
+        {/* Coluna direita — card de proposta gratuita (vidro futurista) */}
+        <div className="lg:col-span-3">
+          <div className="hud-frame neon-pulse relative overflow-hidden rounded-3xl border border-[#2144FF]/40 bg-[#0B1638]/80 p-6 shadow-[0_30px_80px_rgba(0,0,0,0.5)] backdrop-blur-xl lg:sticky lg:top-32">
+            <span className="scan-line" aria-hidden="true" />
+            <p className="text-xs font-extrabold uppercase tracking-[0.18em] text-[#93C5FD]">
+              Proposta gratuita
+            </p>
+            <h2 className="display mt-3 text-2xl text-white">
+              Quero uma proposta gratuita
+            </h2>
+            <p className="mt-2 text-sm leading-6 text-[#B8C4D6]">
+              Preencha e receba a primeira leitura do seu negócio.
+            </p>
+
+            <div className="mt-5">
+              <HeroForm />
             </div>
-          </div>
 
-          <div className="glass float-slow absolute right-0 top-[6%] z-20 hidden sm:flex items-center gap-3 rounded-2xl px-4 py-3 shadow-2xl sm:-right-2">
-            <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-[#2144FF]/25">
-              <TrendingUp size={18} className="text-[#BFDBFE]" />
-            </span>
-            <div>
-              <p className="text-sm font-bold text-white">Campanha no ar</p>
-              <p className="text-xs text-[#A9BBD0]">Google + Meta Ads</p>
+            <div className="mt-5 flex items-center gap-3 rounded-2xl border border-white/10 bg-white/[0.04] px-4 py-3">
+              <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-[#2144FF]/25">
+                <TrendingUp size={17} className="text-[#BFDBFE]" />
+              </span>
+              <p className="text-xs leading-5 text-[#C7D2DE]">
+                <strong className="text-white">Case dentista:</strong> +101,3%
+                de visualizações no Instagram.
+              </p>
             </div>
           </div>
         </div>

@@ -57,7 +57,7 @@ export default function ProvaSocialResultados() {
       <div className="relative mx-auto max-w-7xl">
         <FadeIn className="flex flex-col justify-between gap-6 md:flex-row md:items-end">
           <div className="max-w-3xl">
-            <p className="section-kicker">Quem já passou por aqui</p>
+            <p className="section-kicker">/// 02 · Resultados comprovados</p>
             <h2 className="display mt-5 text-4xl text-white md:text-6xl">
               Resultado de{" "}
               <span className="gradient-text">quem contratou.</span>

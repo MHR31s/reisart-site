@@ -34,12 +34,12 @@ const pilares = [
 export default function EncontradoIA() {
   return (
     <section className="relative overflow-hidden bg-[#05070D] px-6 py-20 md:py-28">
-      <div className="pointer-events-none absolute -right-40 top-10 h-[520px] w-[520px] rounded-full bg-[radial-gradient(circle,rgba(234,88,12,0.32)_0%,transparent_70%)] blur-3xl" />
+      <div className="pointer-events-none absolute -right-40 top-10 h-[520px] w-[520px] rounded-full bg-[radial-gradient(circle,rgba(59,130,255,0.32)_0%,transparent_70%)] blur-3xl" />
       <div className="pointer-events-none absolute -left-40 bottom-0 h-[420px] w-[420px] rounded-full bg-[radial-gradient(circle,rgba(33,68,255,0.28)_0%,transparent_70%)] blur-3xl" />
 
       <div className="relative mx-auto grid max-w-7xl grid-cols-1 gap-14 lg:grid-cols-2 lg:items-center">
         <FadeIn className="min-w-0">
-          <p className="section-kicker">Busca em nova era</p>
+          <p className="section-kicker">/// 04 · Busca em nova era</p>
           <h2 className="display mt-5 text-4xl text-white md:text-6xl">
             Seja encontrado onde seu cliente pesquisa:{" "}
             <span className="gradient-text">no Google e no ChatGPT.</span>
