@@ -12,8 +12,8 @@ import FadeIn from "@/components/FadeIn";
 
 const planos = [
   {
-    nome: "Essencial",
-    slug: "essencial",
+    nome: "Plano 1 – Básico",
+    slug: "basico",
     subtitulo: "Comece a ser visto no digital.",
     objetivo:
       "Criar presença digital e começar a atrair o público certo.",
@@ -30,7 +30,7 @@ const planos = [
     ],
   },
   {
-    nome: "Crescimento",
+    nome: "Plano 2 – Crescimento",
     slug: "crescimento",
     subtitulo: "Mais canais trabalhando juntos.",
     objetivo:
@@ -49,8 +49,8 @@ const planos = [
     ],
   },
   {
-    nome: "Performance",
-    slug: "performance",
+    nome: "Plano 3 – Escala",
+    slug: "escala",
     subtitulo: "Presença forte na sua região.",
     objetivo:
       "Investir mais em anúncios e otimização para ganhar espaço na sua região.",
@@ -67,8 +67,8 @@ const planos = [
     ],
   },
   {
-    nome: "Premium",
-    slug: "premium",
+    nome: "Plano 4 – Presença Total",
+    slug: "presenca-total",
     subtitulo: "Tecnologia, automação e dados no seu atendimento.",
     objetivo:
       "Unir tecnologia, automação e dados para organizar e acelerar o atendimento.",
