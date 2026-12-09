@@ -14,7 +14,6 @@ const planos = [
   {
     nome: "Plano 1 – Básico",
     slug: "basico",
-    preco: "R$ 597",
     subtitulo: "Comece a ser visto no digital.",
     objetivo:
       "Criar presença digital e começar a atrair o público certo.",
@@ -33,7 +32,6 @@ const planos = [
   {
     nome: "Plano 2 – Crescimento",
     slug: "crescimento",
-    preco: "R$ 1.497",
     subtitulo: "Mais canais trabalhando juntos.",
     objetivo:
       "Fortalecer a marca e atrair mais contatos com campanhas e conteúdo em conjunto.",
@@ -53,7 +51,6 @@ const planos = [
   {
     nome: "Plano 3 – Escala",
     slug: "escala",
-    preco: "R$ 2.497",
     subtitulo: "Presença forte na sua região.",
     objetivo:
       "Investir mais em anúncios e otimização para ganhar espaço na sua região.",
@@ -72,7 +69,6 @@ const planos = [
   {
     nome: "Plano 4 – Presença Total",
     slug: "presenca-total",
-    preco: "R$ 6.000",
     subtitulo: "Tecnologia, automação e dados no seu atendimento.",
     objetivo:
       "Unir tecnologia, automação e dados para organizar e acelerar o atendimento.",
@@ -108,9 +104,6 @@ export default function Planos() {
             Do primeiro passo digital à tecnologia, automação e inteligência de
             dados, cada plano organiza estratégia, conteúdo, tráfego e
             acompanhamento.
-          </p>
-          <p className="mt-4 text-sm font-semibold text-[#4A5878]">
-            Valores mensais de gestão; verba de anúncios à parte.
           </p>
         </FadeIn>
 
@@ -164,23 +157,6 @@ export default function Planos() {
                     ].join(" ")}
                   >
                     {plano.subtitulo}
-                  </p>
-
-                  <p
-                    className={[
-                      "display mt-5 text-4xl",
-                      isRecomendado ? "text-[#FFFFFF]" : "text-[#0B1638]",
-                    ].join(" ")}
-                  >
-                    {plano.preco}
-                    <span
-                      className={[
-                        "ml-1 text-base font-bold",
-                        isRecomendado ? "text-[#FFFFFF]/80" : "text-[#4A5878]",
-                      ].join(" ")}
-                    >
-                      /mês
-                    </span>
                   </p>
 
                   <p
