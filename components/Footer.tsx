@@ -76,6 +76,10 @@ export default function Footer() {
               com posicionamento, autoridade e previsibilidade comercial.
             </p>
 
+            <p className="mt-3 max-w-sm text-sm font-semibold leading-7 text-white">
+              Transformamos ideias em resultados reais.
+            </p>
+
             <div className="mt-8 flex items-center gap-4">
               <a
                 href="https://www.instagram.com/reisartmkd/"
@@ -132,6 +136,20 @@ export default function Footer() {
             </h4>
             <div className="mt-5 space-y-3 text-sm text-[#7A8E9E]">
               <p>(19) 99139-2850</p>
+              <a
+                href="mailto:reisart.logo@gmail.com"
+                className="block hover:text-[#2144FF]"
+              >
+                reisart.logo@gmail.com
+              </a>
+              <p>
+                Rua Martim Afonso de Souza, 33 — Castelinho, Piracicaba/SP —
+                CEP 13.403-045
+              </p>
+              <p>
+                Segunda a sexta-feira, das 08:00 às 18:00; sábado e domingo,
+                fechado
+              </p>
               <a
                 href="https://www.instagram.com/reisartmkd/"
                 target="_blank"
